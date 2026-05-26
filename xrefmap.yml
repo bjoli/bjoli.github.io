@@ -1,0 +1,1732 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: Benchmarks
+  name: Benchmarks
+  href: api/Benchmarks.html
+  commentId: N:Benchmarks
+  fullName: Benchmarks
+  nameWithType: Benchmarks
+- uid: Benchmarks.IntMapBenchmarks
+  name: IntMapBenchmarks
+  href: api/Benchmarks.IntMapBenchmarks.html
+  commentId: T:Benchmarks.IntMapBenchmarks
+  fullName: Benchmarks.IntMapBenchmarks
+  nameWithType: IntMapBenchmarks
+- uid: Benchmarks.IntMapBenchmarks.Build_Dict
+  name: Build_Dict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_Dict
+  commentId: M:Benchmarks.IntMapBenchmarks.Build_Dict
+  fullName: Benchmarks.IntMapBenchmarks.Build_Dict()
+  nameWithType: IntMapBenchmarks.Build_Dict()
+- uid: Benchmarks.IntMapBenchmarks.Build_Dict*
+  name: Build_Dict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_Dict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Build_Dict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Build_Dict
+  nameWithType: IntMapBenchmarks.Build_Dict
+- uid: Benchmarks.IntMapBenchmarks.Build_ExtHashMap
+  name: Build_ExtHashMap()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_ExtHashMap
+  commentId: M:Benchmarks.IntMapBenchmarks.Build_ExtHashMap
+  fullName: Benchmarks.IntMapBenchmarks.Build_ExtHashMap()
+  nameWithType: IntMapBenchmarks.Build_ExtHashMap()
+- uid: Benchmarks.IntMapBenchmarks.Build_ExtHashMap*
+  name: Build_ExtHashMap
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_ExtHashMap_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Build_ExtHashMap
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Build_ExtHashMap
+  nameWithType: IntMapBenchmarks.Build_ExtHashMap
+- uid: Benchmarks.IntMapBenchmarks.Build_ImmDict
+  name: Build_ImmDict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_ImmDict
+  commentId: M:Benchmarks.IntMapBenchmarks.Build_ImmDict
+  fullName: Benchmarks.IntMapBenchmarks.Build_ImmDict()
+  nameWithType: IntMapBenchmarks.Build_ImmDict()
+- uid: Benchmarks.IntMapBenchmarks.Build_ImmDict*
+  name: Build_ImmDict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_ImmDict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Build_ImmDict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Build_ImmDict
+  nameWithType: IntMapBenchmarks.Build_ImmDict
+- uid: Benchmarks.IntMapBenchmarks.Build_ImmSortedDict
+  name: Build_ImmSortedDict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_ImmSortedDict
+  commentId: M:Benchmarks.IntMapBenchmarks.Build_ImmSortedDict
+  fullName: Benchmarks.IntMapBenchmarks.Build_ImmSortedDict()
+  nameWithType: IntMapBenchmarks.Build_ImmSortedDict()
+- uid: Benchmarks.IntMapBenchmarks.Build_ImmSortedDict*
+  name: Build_ImmSortedDict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_ImmSortedDict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Build_ImmSortedDict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Build_ImmSortedDict
+  nameWithType: IntMapBenchmarks.Build_ImmSortedDict
+- uid: Benchmarks.IntMapBenchmarks.Build_Map
+  name: Build_Map()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_Map
+  commentId: M:Benchmarks.IntMapBenchmarks.Build_Map
+  fullName: Benchmarks.IntMapBenchmarks.Build_Map()
+  nameWithType: IntMapBenchmarks.Build_Map()
+- uid: Benchmarks.IntMapBenchmarks.Build_Map*
+  name: Build_Map
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_Map_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Build_Map
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Build_Map
+  nameWithType: IntMapBenchmarks.Build_Map
+- uid: Benchmarks.IntMapBenchmarks.Build_MapBuilder
+  name: Build_MapBuilder()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_MapBuilder
+  commentId: M:Benchmarks.IntMapBenchmarks.Build_MapBuilder
+  fullName: Benchmarks.IntMapBenchmarks.Build_MapBuilder()
+  nameWithType: IntMapBenchmarks.Build_MapBuilder()
+- uid: Benchmarks.IntMapBenchmarks.Build_MapBuilder*
+  name: Build_MapBuilder
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_MapBuilder_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Build_MapBuilder
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Build_MapBuilder
+  nameWithType: IntMapBenchmarks.Build_MapBuilder
+- uid: Benchmarks.IntMapBenchmarks.Build_TransientMap
+  name: Build_TransientMap()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_TransientMap
+  commentId: M:Benchmarks.IntMapBenchmarks.Build_TransientMap
+  fullName: Benchmarks.IntMapBenchmarks.Build_TransientMap()
+  nameWithType: IntMapBenchmarks.Build_TransientMap()
+- uid: Benchmarks.IntMapBenchmarks.Build_TransientMap*
+  name: Build_TransientMap
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Build_TransientMap_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Build_TransientMap
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Build_TransientMap
+  nameWithType: IntMapBenchmarks.Build_TransientMap
+- uid: Benchmarks.IntMapBenchmarks.IterateInternal_Map
+  name: IterateInternal_Map()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_IterateInternal_Map
+  commentId: M:Benchmarks.IntMapBenchmarks.IterateInternal_Map
+  fullName: Benchmarks.IntMapBenchmarks.IterateInternal_Map()
+  nameWithType: IntMapBenchmarks.IterateInternal_Map()
+- uid: Benchmarks.IntMapBenchmarks.IterateInternal_Map*
+  name: IterateInternal_Map
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_IterateInternal_Map_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.IterateInternal_Map
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.IterateInternal_Map
+  nameWithType: IntMapBenchmarks.IterateInternal_Map
+- uid: Benchmarks.IntMapBenchmarks.Iterate_Dict
+  name: Iterate_Dict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Iterate_Dict
+  commentId: M:Benchmarks.IntMapBenchmarks.Iterate_Dict
+  fullName: Benchmarks.IntMapBenchmarks.Iterate_Dict()
+  nameWithType: IntMapBenchmarks.Iterate_Dict()
+- uid: Benchmarks.IntMapBenchmarks.Iterate_Dict*
+  name: Iterate_Dict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Iterate_Dict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Iterate_Dict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Iterate_Dict
+  nameWithType: IntMapBenchmarks.Iterate_Dict
+- uid: Benchmarks.IntMapBenchmarks.Iterate_ExtHashMap
+  name: Iterate_ExtHashMap()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Iterate_ExtHashMap
+  commentId: M:Benchmarks.IntMapBenchmarks.Iterate_ExtHashMap
+  fullName: Benchmarks.IntMapBenchmarks.Iterate_ExtHashMap()
+  nameWithType: IntMapBenchmarks.Iterate_ExtHashMap()
+- uid: Benchmarks.IntMapBenchmarks.Iterate_ExtHashMap*
+  name: Iterate_ExtHashMap
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Iterate_ExtHashMap_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Iterate_ExtHashMap
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Iterate_ExtHashMap
+  nameWithType: IntMapBenchmarks.Iterate_ExtHashMap
+- uid: Benchmarks.IntMapBenchmarks.Iterate_ImmDict
+  name: Iterate_ImmDict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Iterate_ImmDict
+  commentId: M:Benchmarks.IntMapBenchmarks.Iterate_ImmDict
+  fullName: Benchmarks.IntMapBenchmarks.Iterate_ImmDict()
+  nameWithType: IntMapBenchmarks.Iterate_ImmDict()
+- uid: Benchmarks.IntMapBenchmarks.Iterate_ImmDict*
+  name: Iterate_ImmDict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Iterate_ImmDict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Iterate_ImmDict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Iterate_ImmDict
+  nameWithType: IntMapBenchmarks.Iterate_ImmDict
+- uid: Benchmarks.IntMapBenchmarks.Iterate_Map
+  name: Iterate_Map()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Iterate_Map
+  commentId: M:Benchmarks.IntMapBenchmarks.Iterate_Map
+  fullName: Benchmarks.IntMapBenchmarks.Iterate_Map()
+  nameWithType: IntMapBenchmarks.Iterate_Map()
+- uid: Benchmarks.IntMapBenchmarks.Iterate_Map*
+  name: Iterate_Map
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Iterate_Map_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Iterate_Map
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Iterate_Map
+  nameWithType: IntMapBenchmarks.Iterate_Map
+- uid: Benchmarks.IntMapBenchmarks.N
+  name: N
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_N
+  commentId: P:Benchmarks.IntMapBenchmarks.N
+  fullName: Benchmarks.IntMapBenchmarks.N
+  nameWithType: IntMapBenchmarks.N
+- uid: Benchmarks.IntMapBenchmarks.N*
+  name: N
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_N_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.N
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.N
+  nameWithType: IntMapBenchmarks.N
+- uid: Benchmarks.IntMapBenchmarks.Remove_Dict
+  name: Remove_Dict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Remove_Dict
+  commentId: M:Benchmarks.IntMapBenchmarks.Remove_Dict
+  fullName: Benchmarks.IntMapBenchmarks.Remove_Dict()
+  nameWithType: IntMapBenchmarks.Remove_Dict()
+- uid: Benchmarks.IntMapBenchmarks.Remove_Dict*
+  name: Remove_Dict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Remove_Dict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Remove_Dict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Remove_Dict
+  nameWithType: IntMapBenchmarks.Remove_Dict
+- uid: Benchmarks.IntMapBenchmarks.Remove_ExtHashMap
+  name: Remove_ExtHashMap()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Remove_ExtHashMap
+  commentId: M:Benchmarks.IntMapBenchmarks.Remove_ExtHashMap
+  fullName: Benchmarks.IntMapBenchmarks.Remove_ExtHashMap()
+  nameWithType: IntMapBenchmarks.Remove_ExtHashMap()
+- uid: Benchmarks.IntMapBenchmarks.Remove_ExtHashMap*
+  name: Remove_ExtHashMap
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Remove_ExtHashMap_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Remove_ExtHashMap
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Remove_ExtHashMap
+  nameWithType: IntMapBenchmarks.Remove_ExtHashMap
+- uid: Benchmarks.IntMapBenchmarks.Remove_ImmDict
+  name: Remove_ImmDict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Remove_ImmDict
+  commentId: M:Benchmarks.IntMapBenchmarks.Remove_ImmDict
+  fullName: Benchmarks.IntMapBenchmarks.Remove_ImmDict()
+  nameWithType: IntMapBenchmarks.Remove_ImmDict()
+- uid: Benchmarks.IntMapBenchmarks.Remove_ImmDict*
+  name: Remove_ImmDict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Remove_ImmDict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Remove_ImmDict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Remove_ImmDict
+  nameWithType: IntMapBenchmarks.Remove_ImmDict
+- uid: Benchmarks.IntMapBenchmarks.Remove_Map
+  name: Remove_Map()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Remove_Map
+  commentId: M:Benchmarks.IntMapBenchmarks.Remove_Map
+  fullName: Benchmarks.IntMapBenchmarks.Remove_Map()
+  nameWithType: IntMapBenchmarks.Remove_Map()
+- uid: Benchmarks.IntMapBenchmarks.Remove_Map*
+  name: Remove_Map
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Remove_Map_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Remove_Map
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Remove_Map
+  nameWithType: IntMapBenchmarks.Remove_Map
+- uid: Benchmarks.IntMapBenchmarks.Remove_TransientMap
+  name: Remove_TransientMap()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Remove_TransientMap
+  commentId: M:Benchmarks.IntMapBenchmarks.Remove_TransientMap
+  fullName: Benchmarks.IntMapBenchmarks.Remove_TransientMap()
+  nameWithType: IntMapBenchmarks.Remove_TransientMap()
+- uid: Benchmarks.IntMapBenchmarks.Remove_TransientMap*
+  name: Remove_TransientMap
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Remove_TransientMap_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Remove_TransientMap
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Remove_TransientMap
+  nameWithType: IntMapBenchmarks.Remove_TransientMap
+- uid: Benchmarks.IntMapBenchmarks.Retrieve_Dict
+  name: Retrieve_Dict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Retrieve_Dict
+  commentId: M:Benchmarks.IntMapBenchmarks.Retrieve_Dict
+  fullName: Benchmarks.IntMapBenchmarks.Retrieve_Dict()
+  nameWithType: IntMapBenchmarks.Retrieve_Dict()
+- uid: Benchmarks.IntMapBenchmarks.Retrieve_Dict*
+  name: Retrieve_Dict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Retrieve_Dict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Retrieve_Dict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Retrieve_Dict
+  nameWithType: IntMapBenchmarks.Retrieve_Dict
+- uid: Benchmarks.IntMapBenchmarks.Retrieve_ExtHashMap
+  name: Retrieve_ExtHashMap()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Retrieve_ExtHashMap
+  commentId: M:Benchmarks.IntMapBenchmarks.Retrieve_ExtHashMap
+  fullName: Benchmarks.IntMapBenchmarks.Retrieve_ExtHashMap()
+  nameWithType: IntMapBenchmarks.Retrieve_ExtHashMap()
+- uid: Benchmarks.IntMapBenchmarks.Retrieve_ExtHashMap*
+  name: Retrieve_ExtHashMap
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Retrieve_ExtHashMap_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Retrieve_ExtHashMap
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Retrieve_ExtHashMap
+  nameWithType: IntMapBenchmarks.Retrieve_ExtHashMap
+- uid: Benchmarks.IntMapBenchmarks.Retrieve_ImmDict
+  name: Retrieve_ImmDict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Retrieve_ImmDict
+  commentId: M:Benchmarks.IntMapBenchmarks.Retrieve_ImmDict
+  fullName: Benchmarks.IntMapBenchmarks.Retrieve_ImmDict()
+  nameWithType: IntMapBenchmarks.Retrieve_ImmDict()
+- uid: Benchmarks.IntMapBenchmarks.Retrieve_ImmDict*
+  name: Retrieve_ImmDict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Retrieve_ImmDict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Retrieve_ImmDict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Retrieve_ImmDict
+  nameWithType: IntMapBenchmarks.Retrieve_ImmDict
+- uid: Benchmarks.IntMapBenchmarks.Retrieve_Map
+  name: Retrieve_Map()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Retrieve_Map
+  commentId: M:Benchmarks.IntMapBenchmarks.Retrieve_Map
+  fullName: Benchmarks.IntMapBenchmarks.Retrieve_Map()
+  nameWithType: IntMapBenchmarks.Retrieve_Map()
+- uid: Benchmarks.IntMapBenchmarks.Retrieve_Map*
+  name: Retrieve_Map
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Retrieve_Map_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Retrieve_Map
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Retrieve_Map
+  nameWithType: IntMapBenchmarks.Retrieve_Map
+- uid: Benchmarks.IntMapBenchmarks.Setup
+  name: Setup()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Setup
+  commentId: M:Benchmarks.IntMapBenchmarks.Setup
+  fullName: Benchmarks.IntMapBenchmarks.Setup()
+  nameWithType: IntMapBenchmarks.Setup()
+- uid: Benchmarks.IntMapBenchmarks.Setup*
+  name: Setup
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Setup_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Setup
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Setup
+  nameWithType: IntMapBenchmarks.Setup
+- uid: Benchmarks.IntMapBenchmarks.UpdateSet_Dict
+  name: UpdateSet_Dict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_UpdateSet_Dict
+  commentId: M:Benchmarks.IntMapBenchmarks.UpdateSet_Dict
+  fullName: Benchmarks.IntMapBenchmarks.UpdateSet_Dict()
+  nameWithType: IntMapBenchmarks.UpdateSet_Dict()
+- uid: Benchmarks.IntMapBenchmarks.UpdateSet_Dict*
+  name: UpdateSet_Dict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_UpdateSet_Dict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.UpdateSet_Dict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.UpdateSet_Dict
+  nameWithType: IntMapBenchmarks.UpdateSet_Dict
+- uid: Benchmarks.IntMapBenchmarks.UpdateSet_ExtHashMap
+  name: UpdateSet_ExtHashMap()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_UpdateSet_ExtHashMap
+  commentId: M:Benchmarks.IntMapBenchmarks.UpdateSet_ExtHashMap
+  fullName: Benchmarks.IntMapBenchmarks.UpdateSet_ExtHashMap()
+  nameWithType: IntMapBenchmarks.UpdateSet_ExtHashMap()
+- uid: Benchmarks.IntMapBenchmarks.UpdateSet_ExtHashMap*
+  name: UpdateSet_ExtHashMap
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_UpdateSet_ExtHashMap_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.UpdateSet_ExtHashMap
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.UpdateSet_ExtHashMap
+  nameWithType: IntMapBenchmarks.UpdateSet_ExtHashMap
+- uid: Benchmarks.IntMapBenchmarks.UpdateSet_ImmDict
+  name: UpdateSet_ImmDict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_UpdateSet_ImmDict
+  commentId: M:Benchmarks.IntMapBenchmarks.UpdateSet_ImmDict
+  fullName: Benchmarks.IntMapBenchmarks.UpdateSet_ImmDict()
+  nameWithType: IntMapBenchmarks.UpdateSet_ImmDict()
+- uid: Benchmarks.IntMapBenchmarks.UpdateSet_ImmDict*
+  name: UpdateSet_ImmDict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_UpdateSet_ImmDict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.UpdateSet_ImmDict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.UpdateSet_ImmDict
+  nameWithType: IntMapBenchmarks.UpdateSet_ImmDict
+- uid: Benchmarks.IntMapBenchmarks.UpdateSet_Map
+  name: UpdateSet_Map()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_UpdateSet_Map
+  commentId: M:Benchmarks.IntMapBenchmarks.UpdateSet_Map
+  fullName: Benchmarks.IntMapBenchmarks.UpdateSet_Map()
+  nameWithType: IntMapBenchmarks.UpdateSet_Map()
+- uid: Benchmarks.IntMapBenchmarks.UpdateSet_Map*
+  name: UpdateSet_Map
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_UpdateSet_Map_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.UpdateSet_Map
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.UpdateSet_Map
+  nameWithType: IntMapBenchmarks.UpdateSet_Map
+- uid: Benchmarks.IntMapBenchmarks.UpdateSet_TransientMap
+  name: UpdateSet_TransientMap()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_UpdateSet_TransientMap
+  commentId: M:Benchmarks.IntMapBenchmarks.UpdateSet_TransientMap
+  fullName: Benchmarks.IntMapBenchmarks.UpdateSet_TransientMap()
+  nameWithType: IntMapBenchmarks.UpdateSet_TransientMap()
+- uid: Benchmarks.IntMapBenchmarks.UpdateSet_TransientMap*
+  name: UpdateSet_TransientMap
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_UpdateSet_TransientMap_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.UpdateSet_TransientMap
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.UpdateSet_TransientMap
+  nameWithType: IntMapBenchmarks.UpdateSet_TransientMap
+- uid: Benchmarks.IntMapBenchmarks.Update_Dict
+  name: Update_Dict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Update_Dict
+  commentId: M:Benchmarks.IntMapBenchmarks.Update_Dict
+  fullName: Benchmarks.IntMapBenchmarks.Update_Dict()
+  nameWithType: IntMapBenchmarks.Update_Dict()
+- uid: Benchmarks.IntMapBenchmarks.Update_Dict*
+  name: Update_Dict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Update_Dict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Update_Dict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Update_Dict
+  nameWithType: IntMapBenchmarks.Update_Dict
+- uid: Benchmarks.IntMapBenchmarks.Update_ExtHashMap
+  name: Update_ExtHashMap()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Update_ExtHashMap
+  commentId: M:Benchmarks.IntMapBenchmarks.Update_ExtHashMap
+  fullName: Benchmarks.IntMapBenchmarks.Update_ExtHashMap()
+  nameWithType: IntMapBenchmarks.Update_ExtHashMap()
+- uid: Benchmarks.IntMapBenchmarks.Update_ExtHashMap*
+  name: Update_ExtHashMap
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Update_ExtHashMap_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Update_ExtHashMap
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Update_ExtHashMap
+  nameWithType: IntMapBenchmarks.Update_ExtHashMap
+- uid: Benchmarks.IntMapBenchmarks.Update_ImmDict
+  name: Update_ImmDict()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Update_ImmDict
+  commentId: M:Benchmarks.IntMapBenchmarks.Update_ImmDict
+  fullName: Benchmarks.IntMapBenchmarks.Update_ImmDict()
+  nameWithType: IntMapBenchmarks.Update_ImmDict()
+- uid: Benchmarks.IntMapBenchmarks.Update_ImmDict*
+  name: Update_ImmDict
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Update_ImmDict_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Update_ImmDict
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Update_ImmDict
+  nameWithType: IntMapBenchmarks.Update_ImmDict
+- uid: Benchmarks.IntMapBenchmarks.Update_Map
+  name: Update_Map()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Update_Map
+  commentId: M:Benchmarks.IntMapBenchmarks.Update_Map
+  fullName: Benchmarks.IntMapBenchmarks.Update_Map()
+  nameWithType: IntMapBenchmarks.Update_Map()
+- uid: Benchmarks.IntMapBenchmarks.Update_Map*
+  name: Update_Map
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Update_Map_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Update_Map
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Update_Map
+  nameWithType: IntMapBenchmarks.Update_Map
+- uid: Benchmarks.IntMapBenchmarks.Update_TransientMap
+  name: Update_TransientMap()
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Update_TransientMap
+  commentId: M:Benchmarks.IntMapBenchmarks.Update_TransientMap
+  fullName: Benchmarks.IntMapBenchmarks.Update_TransientMap()
+  nameWithType: IntMapBenchmarks.Update_TransientMap()
+- uid: Benchmarks.IntMapBenchmarks.Update_TransientMap*
+  name: Update_TransientMap
+  href: api/Benchmarks.IntMapBenchmarks.html#Benchmarks_IntMapBenchmarks_Update_TransientMap_
+  commentId: Overload:Benchmarks.IntMapBenchmarks.Update_TransientMap
+  isSpec: "True"
+  fullName: Benchmarks.IntMapBenchmarks.Update_TransientMap
+  nameWithType: IntMapBenchmarks.Update_TransientMap
+- uid: Map
+  name: Map
+  href: api/Map.html
+  commentId: N:Map
+  fullName: Map
+  nameWithType: Map
+- uid: Map.IKeyValueAction`2
+  name: IKeyValueAction<TK, TV>
+  href: api/Map.IKeyValueAction-2.html
+  commentId: T:Map.IKeyValueAction`2
+  name.vb: IKeyValueAction(Of TK, TV)
+  fullName: Map.IKeyValueAction<TK, TV>
+  fullName.vb: Map.IKeyValueAction(Of TK, TV)
+  nameWithType: IKeyValueAction<TK, TV>
+  nameWithType.vb: IKeyValueAction(Of TK, TV)
+- uid: Map.IKeyValueAction`2.Invoke(`0,`1)
+  name: Invoke(TK, TV)
+  href: api/Map.IKeyValueAction-2.html#Map_IKeyValueAction_2_Invoke__0__1_
+  commentId: M:Map.IKeyValueAction`2.Invoke(`0,`1)
+  fullName: Map.IKeyValueAction<TK, TV>.Invoke(TK, TV)
+  fullName.vb: Map.IKeyValueAction(Of TK, TV).Invoke(TK, TV)
+  nameWithType: IKeyValueAction<TK, TV>.Invoke(TK, TV)
+  nameWithType.vb: IKeyValueAction(Of TK, TV).Invoke(TK, TV)
+- uid: Map.IKeyValueAction`2.Invoke*
+  name: Invoke
+  href: api/Map.IKeyValueAction-2.html#Map_IKeyValueAction_2_Invoke_
+  commentId: Overload:Map.IKeyValueAction`2.Invoke
+  isSpec: "True"
+  fullName: Map.IKeyValueAction<TK, TV>.Invoke
+  fullName.vb: Map.IKeyValueAction(Of TK, TV).Invoke
+  nameWithType: IKeyValueAction<TK, TV>.Invoke
+  nameWithType.vb: IKeyValueAction(Of TK, TV).Invoke
+- uid: Map.MapBuilder`2
+  name: MapBuilder<TK, TV>
+  href: api/Map.MapBuilder-2.html
+  commentId: T:Map.MapBuilder`2
+  name.vb: MapBuilder(Of TK, TV)
+  fullName: Map.MapBuilder<TK, TV>
+  fullName.vb: Map.MapBuilder(Of TK, TV)
+  nameWithType: MapBuilder<TK, TV>
+  nameWithType.vb: MapBuilder(Of TK, TV)
+- uid: Map.MapBuilder`2.#ctor(System.Collections.Generic.IEqualityComparer{`0},System.Int32)
+  name: MapBuilder(IEqualityComparer<TK>?, int)
+  href: api/Map.MapBuilder-2.html#Map_MapBuilder_2__ctor_System_Collections_Generic_IEqualityComparer__0__System_Int32_
+  commentId: M:Map.MapBuilder`2.#ctor(System.Collections.Generic.IEqualityComparer{`0},System.Int32)
+  name.vb: New(IEqualityComparer(Of TK), Integer)
+  fullName: Map.MapBuilder<TK, TV>.MapBuilder(System.Collections.Generic.IEqualityComparer<TK>?, int)
+  fullName.vb: Map.MapBuilder(Of TK, TV).New(System.Collections.Generic.IEqualityComparer(Of TK), Integer)
+  nameWithType: MapBuilder<TK, TV>.MapBuilder(IEqualityComparer<TK>?, int)
+  nameWithType.vb: MapBuilder(Of TK, TV).New(IEqualityComparer(Of TK), Integer)
+- uid: Map.MapBuilder`2.#ctor*
+  name: MapBuilder
+  href: api/Map.MapBuilder-2.html#Map_MapBuilder_2__ctor_
+  commentId: Overload:Map.MapBuilder`2.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Map.MapBuilder<TK, TV>.MapBuilder
+  fullName.vb: Map.MapBuilder(Of TK, TV).New
+  nameWithType: MapBuilder<TK, TV>.MapBuilder
+  nameWithType.vb: MapBuilder(Of TK, TV).New
+- uid: Map.MapBuilder`2.Add(`0,`1)
+  name: Add(TK, TV)
+  href: api/Map.MapBuilder-2.html#Map_MapBuilder_2_Add__0__1_
+  commentId: M:Map.MapBuilder`2.Add(`0,`1)
+  fullName: Map.MapBuilder<TK, TV>.Add(TK, TV)
+  fullName.vb: Map.MapBuilder(Of TK, TV).Add(TK, TV)
+  nameWithType: MapBuilder<TK, TV>.Add(TK, TV)
+  nameWithType.vb: MapBuilder(Of TK, TV).Add(TK, TV)
+- uid: Map.MapBuilder`2.Add*
+  name: Add
+  href: api/Map.MapBuilder-2.html#Map_MapBuilder_2_Add_
+  commentId: Overload:Map.MapBuilder`2.Add
+  isSpec: "True"
+  fullName: Map.MapBuilder<TK, TV>.Add
+  fullName.vb: Map.MapBuilder(Of TK, TV).Add
+  nameWithType: MapBuilder<TK, TV>.Add
+  nameWithType.vb: MapBuilder(Of TK, TV).Add
+- uid: Map.MapBuilder`2.ToImmutable
+  name: ToImmutable()
+  href: api/Map.MapBuilder-2.html#Map_MapBuilder_2_ToImmutable
+  commentId: M:Map.MapBuilder`2.ToImmutable
+  fullName: Map.MapBuilder<TK, TV>.ToImmutable()
+  fullName.vb: Map.MapBuilder(Of TK, TV).ToImmutable()
+  nameWithType: MapBuilder<TK, TV>.ToImmutable()
+  nameWithType.vb: MapBuilder(Of TK, TV).ToImmutable()
+- uid: Map.MapBuilder`2.ToImmutable*
+  name: ToImmutable
+  href: api/Map.MapBuilder-2.html#Map_MapBuilder_2_ToImmutable_
+  commentId: Overload:Map.MapBuilder`2.ToImmutable
+  isSpec: "True"
+  fullName: Map.MapBuilder<TK, TV>.ToImmutable
+  fullName.vb: Map.MapBuilder(Of TK, TV).ToImmutable
+  nameWithType: MapBuilder<TK, TV>.ToImmutable
+  nameWithType.vb: MapBuilder(Of TK, TV).ToImmutable
+- uid: Map.MapEnumerator`2
+  name: MapEnumerator<TK, TV>
+  href: api/Map.MapEnumerator-2.html
+  commentId: T:Map.MapEnumerator`2
+  name.vb: MapEnumerator(Of TK, TV)
+  fullName: Map.MapEnumerator<TK, TV>
+  fullName.vb: Map.MapEnumerator(Of TK, TV)
+  nameWithType: MapEnumerator<TK, TV>
+  nameWithType.vb: MapEnumerator(Of TK, TV)
+- uid: Map.MapEnumerator`2.Current
+  name: Current
+  href: api/Map.MapEnumerator-2.html#Map_MapEnumerator_2_Current
+  commentId: P:Map.MapEnumerator`2.Current
+  fullName: Map.MapEnumerator<TK, TV>.Current
+  fullName.vb: Map.MapEnumerator(Of TK, TV).Current
+  nameWithType: MapEnumerator<TK, TV>.Current
+  nameWithType.vb: MapEnumerator(Of TK, TV).Current
+- uid: Map.MapEnumerator`2.Current*
+  name: Current
+  href: api/Map.MapEnumerator-2.html#Map_MapEnumerator_2_Current_
+  commentId: Overload:Map.MapEnumerator`2.Current
+  isSpec: "True"
+  fullName: Map.MapEnumerator<TK, TV>.Current
+  fullName.vb: Map.MapEnumerator(Of TK, TV).Current
+  nameWithType: MapEnumerator<TK, TV>.Current
+  nameWithType.vb: MapEnumerator(Of TK, TV).Current
+- uid: Map.MapEnumerator`2.Dispose
+  name: Dispose()
+  href: api/Map.MapEnumerator-2.html#Map_MapEnumerator_2_Dispose
+  commentId: M:Map.MapEnumerator`2.Dispose
+  fullName: Map.MapEnumerator<TK, TV>.Dispose()
+  fullName.vb: Map.MapEnumerator(Of TK, TV).Dispose()
+  nameWithType: MapEnumerator<TK, TV>.Dispose()
+  nameWithType.vb: MapEnumerator(Of TK, TV).Dispose()
+- uid: Map.MapEnumerator`2.Dispose*
+  name: Dispose
+  href: api/Map.MapEnumerator-2.html#Map_MapEnumerator_2_Dispose_
+  commentId: Overload:Map.MapEnumerator`2.Dispose
+  isSpec: "True"
+  fullName: Map.MapEnumerator<TK, TV>.Dispose
+  fullName.vb: Map.MapEnumerator(Of TK, TV).Dispose
+  nameWithType: MapEnumerator<TK, TV>.Dispose
+  nameWithType.vb: MapEnumerator(Of TK, TV).Dispose
+- uid: Map.MapEnumerator`2.MoveNext
+  name: MoveNext()
+  href: api/Map.MapEnumerator-2.html#Map_MapEnumerator_2_MoveNext
+  commentId: M:Map.MapEnumerator`2.MoveNext
+  fullName: Map.MapEnumerator<TK, TV>.MoveNext()
+  fullName.vb: Map.MapEnumerator(Of TK, TV).MoveNext()
+  nameWithType: MapEnumerator<TK, TV>.MoveNext()
+  nameWithType.vb: MapEnumerator(Of TK, TV).MoveNext()
+- uid: Map.MapEnumerator`2.MoveNext*
+  name: MoveNext
+  href: api/Map.MapEnumerator-2.html#Map_MapEnumerator_2_MoveNext_
+  commentId: Overload:Map.MapEnumerator`2.MoveNext
+  isSpec: "True"
+  fullName: Map.MapEnumerator<TK, TV>.MoveNext
+  fullName.vb: Map.MapEnumerator(Of TK, TV).MoveNext
+  nameWithType: MapEnumerator<TK, TV>.MoveNext
+  nameWithType.vb: MapEnumerator(Of TK, TV).MoveNext
+- uid: Map.MapEnumerator`2.Reset
+  name: Reset()
+  href: api/Map.MapEnumerator-2.html#Map_MapEnumerator_2_Reset
+  commentId: M:Map.MapEnumerator`2.Reset
+  fullName: Map.MapEnumerator<TK, TV>.Reset()
+  fullName.vb: Map.MapEnumerator(Of TK, TV).Reset()
+  nameWithType: MapEnumerator<TK, TV>.Reset()
+  nameWithType.vb: MapEnumerator(Of TK, TV).Reset()
+- uid: Map.MapEnumerator`2.Reset*
+  name: Reset
+  href: api/Map.MapEnumerator-2.html#Map_MapEnumerator_2_Reset_
+  commentId: Overload:Map.MapEnumerator`2.Reset
+  isSpec: "True"
+  fullName: Map.MapEnumerator<TK, TV>.Reset
+  fullName.vb: Map.MapEnumerator(Of TK, TV).Reset
+  nameWithType: MapEnumerator<TK, TV>.Reset
+  nameWithType.vb: MapEnumerator(Of TK, TV).Reset
+- uid: Map.MapKeyCollection`2
+  name: MapKeyCollection<TK, TV>
+  href: api/Map.MapKeyCollection-2.html
+  commentId: T:Map.MapKeyCollection`2
+  name.vb: MapKeyCollection(Of TK, TV)
+  fullName: Map.MapKeyCollection<TK, TV>
+  fullName.vb: Map.MapKeyCollection(Of TK, TV)
+  nameWithType: MapKeyCollection<TK, TV>
+  nameWithType.vb: MapKeyCollection(Of TK, TV)
+- uid: Map.MapKeyCollection`2.Count
+  name: Count
+  href: api/Map.MapKeyCollection-2.html#Map_MapKeyCollection_2_Count
+  commentId: P:Map.MapKeyCollection`2.Count
+  fullName: Map.MapKeyCollection<TK, TV>.Count
+  fullName.vb: Map.MapKeyCollection(Of TK, TV).Count
+  nameWithType: MapKeyCollection<TK, TV>.Count
+  nameWithType.vb: MapKeyCollection(Of TK, TV).Count
+- uid: Map.MapKeyCollection`2.Count*
+  name: Count
+  href: api/Map.MapKeyCollection-2.html#Map_MapKeyCollection_2_Count_
+  commentId: Overload:Map.MapKeyCollection`2.Count
+  isSpec: "True"
+  fullName: Map.MapKeyCollection<TK, TV>.Count
+  fullName.vb: Map.MapKeyCollection(Of TK, TV).Count
+  nameWithType: MapKeyCollection<TK, TV>.Count
+  nameWithType.vb: MapKeyCollection(Of TK, TV).Count
+- uid: Map.MapKeyCollection`2.GetEnumerator
+  name: GetEnumerator()
+  href: api/Map.MapKeyCollection-2.html#Map_MapKeyCollection_2_GetEnumerator
+  commentId: M:Map.MapKeyCollection`2.GetEnumerator
+  fullName: Map.MapKeyCollection<TK, TV>.GetEnumerator()
+  fullName.vb: Map.MapKeyCollection(Of TK, TV).GetEnumerator()
+  nameWithType: MapKeyCollection<TK, TV>.GetEnumerator()
+  nameWithType.vb: MapKeyCollection(Of TK, TV).GetEnumerator()
+- uid: Map.MapKeyCollection`2.GetEnumerator*
+  name: GetEnumerator
+  href: api/Map.MapKeyCollection-2.html#Map_MapKeyCollection_2_GetEnumerator_
+  commentId: Overload:Map.MapKeyCollection`2.GetEnumerator
+  isSpec: "True"
+  fullName: Map.MapKeyCollection<TK, TV>.GetEnumerator
+  fullName.vb: Map.MapKeyCollection(Of TK, TV).GetEnumerator
+  nameWithType: MapKeyCollection<TK, TV>.GetEnumerator
+  nameWithType.vb: MapKeyCollection(Of TK, TV).GetEnumerator
+- uid: Map.MapKeyEnumerator`2
+  name: MapKeyEnumerator<TK, TV>
+  href: api/Map.MapKeyEnumerator-2.html
+  commentId: T:Map.MapKeyEnumerator`2
+  name.vb: MapKeyEnumerator(Of TK, TV)
+  fullName: Map.MapKeyEnumerator<TK, TV>
+  fullName.vb: Map.MapKeyEnumerator(Of TK, TV)
+  nameWithType: MapKeyEnumerator<TK, TV>
+  nameWithType.vb: MapKeyEnumerator(Of TK, TV)
+- uid: Map.MapKeyEnumerator`2.Current
+  name: Current
+  href: api/Map.MapKeyEnumerator-2.html#Map_MapKeyEnumerator_2_Current
+  commentId: P:Map.MapKeyEnumerator`2.Current
+  fullName: Map.MapKeyEnumerator<TK, TV>.Current
+  fullName.vb: Map.MapKeyEnumerator(Of TK, TV).Current
+  nameWithType: MapKeyEnumerator<TK, TV>.Current
+  nameWithType.vb: MapKeyEnumerator(Of TK, TV).Current
+- uid: Map.MapKeyEnumerator`2.Current*
+  name: Current
+  href: api/Map.MapKeyEnumerator-2.html#Map_MapKeyEnumerator_2_Current_
+  commentId: Overload:Map.MapKeyEnumerator`2.Current
+  isSpec: "True"
+  fullName: Map.MapKeyEnumerator<TK, TV>.Current
+  fullName.vb: Map.MapKeyEnumerator(Of TK, TV).Current
+  nameWithType: MapKeyEnumerator<TK, TV>.Current
+  nameWithType.vb: MapKeyEnumerator(Of TK, TV).Current
+- uid: Map.MapKeyEnumerator`2.Dispose
+  name: Dispose()
+  href: api/Map.MapKeyEnumerator-2.html#Map_MapKeyEnumerator_2_Dispose
+  commentId: M:Map.MapKeyEnumerator`2.Dispose
+  fullName: Map.MapKeyEnumerator<TK, TV>.Dispose()
+  fullName.vb: Map.MapKeyEnumerator(Of TK, TV).Dispose()
+  nameWithType: MapKeyEnumerator<TK, TV>.Dispose()
+  nameWithType.vb: MapKeyEnumerator(Of TK, TV).Dispose()
+- uid: Map.MapKeyEnumerator`2.Dispose*
+  name: Dispose
+  href: api/Map.MapKeyEnumerator-2.html#Map_MapKeyEnumerator_2_Dispose_
+  commentId: Overload:Map.MapKeyEnumerator`2.Dispose
+  isSpec: "True"
+  fullName: Map.MapKeyEnumerator<TK, TV>.Dispose
+  fullName.vb: Map.MapKeyEnumerator(Of TK, TV).Dispose
+  nameWithType: MapKeyEnumerator<TK, TV>.Dispose
+  nameWithType.vb: MapKeyEnumerator(Of TK, TV).Dispose
+- uid: Map.MapKeyEnumerator`2.MoveNext
+  name: MoveNext()
+  href: api/Map.MapKeyEnumerator-2.html#Map_MapKeyEnumerator_2_MoveNext
+  commentId: M:Map.MapKeyEnumerator`2.MoveNext
+  fullName: Map.MapKeyEnumerator<TK, TV>.MoveNext()
+  fullName.vb: Map.MapKeyEnumerator(Of TK, TV).MoveNext()
+  nameWithType: MapKeyEnumerator<TK, TV>.MoveNext()
+  nameWithType.vb: MapKeyEnumerator(Of TK, TV).MoveNext()
+- uid: Map.MapKeyEnumerator`2.MoveNext*
+  name: MoveNext
+  href: api/Map.MapKeyEnumerator-2.html#Map_MapKeyEnumerator_2_MoveNext_
+  commentId: Overload:Map.MapKeyEnumerator`2.MoveNext
+  isSpec: "True"
+  fullName: Map.MapKeyEnumerator<TK, TV>.MoveNext
+  fullName.vb: Map.MapKeyEnumerator(Of TK, TV).MoveNext
+  nameWithType: MapKeyEnumerator<TK, TV>.MoveNext
+  nameWithType.vb: MapKeyEnumerator(Of TK, TV).MoveNext
+- uid: Map.MapKeyEnumerator`2.Reset
+  name: Reset()
+  href: api/Map.MapKeyEnumerator-2.html#Map_MapKeyEnumerator_2_Reset
+  commentId: M:Map.MapKeyEnumerator`2.Reset
+  fullName: Map.MapKeyEnumerator<TK, TV>.Reset()
+  fullName.vb: Map.MapKeyEnumerator(Of TK, TV).Reset()
+  nameWithType: MapKeyEnumerator<TK, TV>.Reset()
+  nameWithType.vb: MapKeyEnumerator(Of TK, TV).Reset()
+- uid: Map.MapKeyEnumerator`2.Reset*
+  name: Reset
+  href: api/Map.MapKeyEnumerator-2.html#Map_MapKeyEnumerator_2_Reset_
+  commentId: Overload:Map.MapKeyEnumerator`2.Reset
+  isSpec: "True"
+  fullName: Map.MapKeyEnumerator<TK, TV>.Reset
+  fullName.vb: Map.MapKeyEnumerator(Of TK, TV).Reset
+  nameWithType: MapKeyEnumerator<TK, TV>.Reset
+  nameWithType.vb: MapKeyEnumerator(Of TK, TV).Reset
+- uid: Map.MapValueCollection`2
+  name: MapValueCollection<TK, TV>
+  href: api/Map.MapValueCollection-2.html
+  commentId: T:Map.MapValueCollection`2
+  name.vb: MapValueCollection(Of TK, TV)
+  fullName: Map.MapValueCollection<TK, TV>
+  fullName.vb: Map.MapValueCollection(Of TK, TV)
+  nameWithType: MapValueCollection<TK, TV>
+  nameWithType.vb: MapValueCollection(Of TK, TV)
+- uid: Map.MapValueCollection`2.Count
+  name: Count
+  href: api/Map.MapValueCollection-2.html#Map_MapValueCollection_2_Count
+  commentId: P:Map.MapValueCollection`2.Count
+  fullName: Map.MapValueCollection<TK, TV>.Count
+  fullName.vb: Map.MapValueCollection(Of TK, TV).Count
+  nameWithType: MapValueCollection<TK, TV>.Count
+  nameWithType.vb: MapValueCollection(Of TK, TV).Count
+- uid: Map.MapValueCollection`2.Count*
+  name: Count
+  href: api/Map.MapValueCollection-2.html#Map_MapValueCollection_2_Count_
+  commentId: Overload:Map.MapValueCollection`2.Count
+  isSpec: "True"
+  fullName: Map.MapValueCollection<TK, TV>.Count
+  fullName.vb: Map.MapValueCollection(Of TK, TV).Count
+  nameWithType: MapValueCollection<TK, TV>.Count
+  nameWithType.vb: MapValueCollection(Of TK, TV).Count
+- uid: Map.MapValueCollection`2.GetEnumerator
+  name: GetEnumerator()
+  href: api/Map.MapValueCollection-2.html#Map_MapValueCollection_2_GetEnumerator
+  commentId: M:Map.MapValueCollection`2.GetEnumerator
+  fullName: Map.MapValueCollection<TK, TV>.GetEnumerator()
+  fullName.vb: Map.MapValueCollection(Of TK, TV).GetEnumerator()
+  nameWithType: MapValueCollection<TK, TV>.GetEnumerator()
+  nameWithType.vb: MapValueCollection(Of TK, TV).GetEnumerator()
+- uid: Map.MapValueCollection`2.GetEnumerator*
+  name: GetEnumerator
+  href: api/Map.MapValueCollection-2.html#Map_MapValueCollection_2_GetEnumerator_
+  commentId: Overload:Map.MapValueCollection`2.GetEnumerator
+  isSpec: "True"
+  fullName: Map.MapValueCollection<TK, TV>.GetEnumerator
+  fullName.vb: Map.MapValueCollection(Of TK, TV).GetEnumerator
+  nameWithType: MapValueCollection<TK, TV>.GetEnumerator
+  nameWithType.vb: MapValueCollection(Of TK, TV).GetEnumerator
+- uid: Map.MapValueEnumerator`2
+  name: MapValueEnumerator<TK, TV>
+  href: api/Map.MapValueEnumerator-2.html
+  commentId: T:Map.MapValueEnumerator`2
+  name.vb: MapValueEnumerator(Of TK, TV)
+  fullName: Map.MapValueEnumerator<TK, TV>
+  fullName.vb: Map.MapValueEnumerator(Of TK, TV)
+  nameWithType: MapValueEnumerator<TK, TV>
+  nameWithType.vb: MapValueEnumerator(Of TK, TV)
+- uid: Map.MapValueEnumerator`2.Current
+  name: Current
+  href: api/Map.MapValueEnumerator-2.html#Map_MapValueEnumerator_2_Current
+  commentId: P:Map.MapValueEnumerator`2.Current
+  fullName: Map.MapValueEnumerator<TK, TV>.Current
+  fullName.vb: Map.MapValueEnumerator(Of TK, TV).Current
+  nameWithType: MapValueEnumerator<TK, TV>.Current
+  nameWithType.vb: MapValueEnumerator(Of TK, TV).Current
+- uid: Map.MapValueEnumerator`2.Current*
+  name: Current
+  href: api/Map.MapValueEnumerator-2.html#Map_MapValueEnumerator_2_Current_
+  commentId: Overload:Map.MapValueEnumerator`2.Current
+  isSpec: "True"
+  fullName: Map.MapValueEnumerator<TK, TV>.Current
+  fullName.vb: Map.MapValueEnumerator(Of TK, TV).Current
+  nameWithType: MapValueEnumerator<TK, TV>.Current
+  nameWithType.vb: MapValueEnumerator(Of TK, TV).Current
+- uid: Map.MapValueEnumerator`2.Dispose
+  name: Dispose()
+  href: api/Map.MapValueEnumerator-2.html#Map_MapValueEnumerator_2_Dispose
+  commentId: M:Map.MapValueEnumerator`2.Dispose
+  fullName: Map.MapValueEnumerator<TK, TV>.Dispose()
+  fullName.vb: Map.MapValueEnumerator(Of TK, TV).Dispose()
+  nameWithType: MapValueEnumerator<TK, TV>.Dispose()
+  nameWithType.vb: MapValueEnumerator(Of TK, TV).Dispose()
+- uid: Map.MapValueEnumerator`2.Dispose*
+  name: Dispose
+  href: api/Map.MapValueEnumerator-2.html#Map_MapValueEnumerator_2_Dispose_
+  commentId: Overload:Map.MapValueEnumerator`2.Dispose
+  isSpec: "True"
+  fullName: Map.MapValueEnumerator<TK, TV>.Dispose
+  fullName.vb: Map.MapValueEnumerator(Of TK, TV).Dispose
+  nameWithType: MapValueEnumerator<TK, TV>.Dispose
+  nameWithType.vb: MapValueEnumerator(Of TK, TV).Dispose
+- uid: Map.MapValueEnumerator`2.MoveNext
+  name: MoveNext()
+  href: api/Map.MapValueEnumerator-2.html#Map_MapValueEnumerator_2_MoveNext
+  commentId: M:Map.MapValueEnumerator`2.MoveNext
+  fullName: Map.MapValueEnumerator<TK, TV>.MoveNext()
+  fullName.vb: Map.MapValueEnumerator(Of TK, TV).MoveNext()
+  nameWithType: MapValueEnumerator<TK, TV>.MoveNext()
+  nameWithType.vb: MapValueEnumerator(Of TK, TV).MoveNext()
+- uid: Map.MapValueEnumerator`2.MoveNext*
+  name: MoveNext
+  href: api/Map.MapValueEnumerator-2.html#Map_MapValueEnumerator_2_MoveNext_
+  commentId: Overload:Map.MapValueEnumerator`2.MoveNext
+  isSpec: "True"
+  fullName: Map.MapValueEnumerator<TK, TV>.MoveNext
+  fullName.vb: Map.MapValueEnumerator(Of TK, TV).MoveNext
+  nameWithType: MapValueEnumerator<TK, TV>.MoveNext
+  nameWithType.vb: MapValueEnumerator(Of TK, TV).MoveNext
+- uid: Map.MapValueEnumerator`2.Reset
+  name: Reset()
+  href: api/Map.MapValueEnumerator-2.html#Map_MapValueEnumerator_2_Reset
+  commentId: M:Map.MapValueEnumerator`2.Reset
+  fullName: Map.MapValueEnumerator<TK, TV>.Reset()
+  fullName.vb: Map.MapValueEnumerator(Of TK, TV).Reset()
+  nameWithType: MapValueEnumerator<TK, TV>.Reset()
+  nameWithType.vb: MapValueEnumerator(Of TK, TV).Reset()
+- uid: Map.MapValueEnumerator`2.Reset*
+  name: Reset
+  href: api/Map.MapValueEnumerator-2.html#Map_MapValueEnumerator_2_Reset_
+  commentId: Overload:Map.MapValueEnumerator`2.Reset
+  isSpec: "True"
+  fullName: Map.MapValueEnumerator<TK, TV>.Reset
+  fullName.vb: Map.MapValueEnumerator(Of TK, TV).Reset
+  nameWithType: MapValueEnumerator<TK, TV>.Reset
+  nameWithType.vb: MapValueEnumerator(Of TK, TV).Reset
+- uid: Map.Map`2
+  name: Map<TK, TV>
+  href: api/Map.Map-2.html
+  commentId: T:Map.Map`2
+  name.vb: Map(Of TK, TV)
+  fullName: Map.Map<TK, TV>
+  fullName.vb: Map.Map(Of TK, TV)
+  nameWithType: Map<TK, TV>
+  nameWithType.vb: Map(Of TK, TV)
+- uid: Map.Map`2.#ctor
+  name: Map()
+  href: api/Map.Map-2.html#Map_Map_2__ctor
+  commentId: M:Map.Map`2.#ctor
+  name.vb: New()
+  fullName: Map.Map<TK, TV>.Map()
+  fullName.vb: Map.Map(Of TK, TV).New()
+  nameWithType: Map<TK, TV>.Map()
+  nameWithType.vb: Map(Of TK, TV).New()
+- uid: Map.Map`2.#ctor(System.Collections.Generic.IEqualityComparer{`0})
+  name: Map(IEqualityComparer<TK>)
+  href: api/Map.Map-2.html#Map_Map_2__ctor_System_Collections_Generic_IEqualityComparer__0__
+  commentId: M:Map.Map`2.#ctor(System.Collections.Generic.IEqualityComparer{`0})
+  name.vb: New(IEqualityComparer(Of TK))
+  fullName: Map.Map<TK, TV>.Map(System.Collections.Generic.IEqualityComparer<TK>)
+  fullName.vb: Map.Map(Of TK, TV).New(System.Collections.Generic.IEqualityComparer(Of TK))
+  nameWithType: Map<TK, TV>.Map(IEqualityComparer<TK>)
+  nameWithType.vb: Map(Of TK, TV).New(IEqualityComparer(Of TK))
+- uid: Map.Map`2.#ctor*
+  name: Map
+  href: api/Map.Map-2.html#Map_Map_2__ctor_
+  commentId: Overload:Map.Map`2.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Map.Map<TK, TV>.Map
+  fullName.vb: Map.Map(Of TK, TV).New
+  nameWithType: Map<TK, TV>.Map
+  nameWithType.vb: Map(Of TK, TV).New
+- uid: Map.Map`2.Add(`0,`1)
+  name: Add(TK, TV)
+  href: api/Map.Map-2.html#Map_Map_2_Add__0__1_
+  commentId: M:Map.Map`2.Add(`0,`1)
+  fullName: Map.Map<TK, TV>.Add(TK, TV)
+  fullName.vb: Map.Map(Of TK, TV).Add(TK, TV)
+  nameWithType: Map<TK, TV>.Add(TK, TV)
+  nameWithType.vb: Map(Of TK, TV).Add(TK, TV)
+- uid: Map.Map`2.Add*
+  name: Add
+  href: api/Map.Map-2.html#Map_Map_2_Add_
+  commentId: Overload:Map.Map`2.Add
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Add
+  fullName.vb: Map.Map(Of TK, TV).Add
+  nameWithType: Map<TK, TV>.Add
+  nameWithType.vb: Map(Of TK, TV).Add
+- uid: Map.Map`2.ContainsKey(`0)
+  name: ContainsKey(TK)
+  href: api/Map.Map-2.html#Map_Map_2_ContainsKey__0_
+  commentId: M:Map.Map`2.ContainsKey(`0)
+  fullName: Map.Map<TK, TV>.ContainsKey(TK)
+  fullName.vb: Map.Map(Of TK, TV).ContainsKey(TK)
+  nameWithType: Map<TK, TV>.ContainsKey(TK)
+  nameWithType.vb: Map(Of TK, TV).ContainsKey(TK)
+- uid: Map.Map`2.ContainsKey*
+  name: ContainsKey
+  href: api/Map.Map-2.html#Map_Map_2_ContainsKey_
+  commentId: Overload:Map.Map`2.ContainsKey
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.ContainsKey
+  fullName.vb: Map.Map(Of TK, TV).ContainsKey
+  nameWithType: Map<TK, TV>.ContainsKey
+  nameWithType.vb: Map(Of TK, TV).ContainsKey
+- uid: Map.Map`2.Count
+  name: Count
+  href: api/Map.Map-2.html#Map_Map_2_Count
+  commentId: P:Map.Map`2.Count
+  fullName: Map.Map<TK, TV>.Count
+  fullName.vb: Map.Map(Of TK, TV).Count
+  nameWithType: Map<TK, TV>.Count
+  nameWithType.vb: Map(Of TK, TV).Count
+- uid: Map.Map`2.Count*
+  name: Count
+  href: api/Map.Map-2.html#Map_Map_2_Count_
+  commentId: Overload:Map.Map`2.Count
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Count
+  fullName.vb: Map.Map(Of TK, TV).Count
+  nameWithType: Map<TK, TV>.Count
+  nameWithType.vb: Map(Of TK, TV).Count
+- uid: Map.Map`2.Empty
+  name: Empty
+  href: api/Map.Map-2.html#Map_Map_2_Empty
+  commentId: F:Map.Map`2.Empty
+  fullName: Map.Map<TK, TV>.Empty
+  fullName.vb: Map.Map(Of TK, TV).Empty
+  nameWithType: Map<TK, TV>.Empty
+  nameWithType.vb: Map(Of TK, TV).Empty
+- uid: Map.Map`2.Equals(Map.Map{`0,`1})
+  name: Equals(Map<TK, TV>?)
+  href: api/Map.Map-2.html#Map_Map_2_Equals_Map_Map__0__1__
+  commentId: M:Map.Map`2.Equals(Map.Map{`0,`1})
+  name.vb: Equals(Map(Of TK, TV))
+  fullName: Map.Map<TK, TV>.Equals(Map.Map<TK, TV>?)
+  fullName.vb: Map.Map(Of TK, TV).Equals(Map.Map(Of TK, TV))
+  nameWithType: Map<TK, TV>.Equals(Map<TK, TV>?)
+  nameWithType.vb: Map(Of TK, TV).Equals(Map(Of TK, TV))
+- uid: Map.Map`2.Equals(System.Object)
+  name: Equals(object?)
+  href: api/Map.Map-2.html#Map_Map_2_Equals_System_Object_
+  commentId: M:Map.Map`2.Equals(System.Object)
+  name.vb: Equals(Object)
+  fullName: Map.Map<TK, TV>.Equals(object?)
+  fullName.vb: Map.Map(Of TK, TV).Equals(Object)
+  nameWithType: Map<TK, TV>.Equals(object?)
+  nameWithType.vb: Map(Of TK, TV).Equals(Object)
+- uid: Map.Map`2.Equals*
+  name: Equals
+  href: api/Map.Map-2.html#Map_Map_2_Equals_
+  commentId: Overload:Map.Map`2.Equals
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Equals
+  fullName.vb: Map.Map(Of TK, TV).Equals
+  nameWithType: Map<TK, TV>.Equals
+  nameWithType.vb: Map(Of TK, TV).Equals
+- uid: Map.Map`2.Exists(System.Func{`0,`1,System.Boolean})
+  name: Exists(Func<TK, TV, bool>)
+  href: api/Map.Map-2.html#Map_Map_2_Exists_System_Func__0__1_System_Boolean__
+  commentId: M:Map.Map`2.Exists(System.Func{`0,`1,System.Boolean})
+  name.vb: Exists(Func(Of TK, TV, Boolean))
+  fullName: Map.Map<TK, TV>.Exists(System.Func<TK, TV, bool>)
+  fullName.vb: Map.Map(Of TK, TV).Exists(System.Func(Of TK, TV, Boolean))
+  nameWithType: Map<TK, TV>.Exists(Func<TK, TV, bool>)
+  nameWithType.vb: Map(Of TK, TV).Exists(Func(Of TK, TV, Boolean))
+- uid: Map.Map`2.Exists*
+  name: Exists
+  href: api/Map.Map-2.html#Map_Map_2_Exists_
+  commentId: Overload:Map.Map`2.Exists
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Exists
+  fullName.vb: Map.Map(Of TK, TV).Exists
+  nameWithType: Map<TK, TV>.Exists
+  nameWithType.vb: Map(Of TK, TV).Exists
+- uid: Map.Map`2.Filter(System.Func{`1,`1,System.Boolean})
+  name: Filter(Func<TV, TV, bool>)
+  href: api/Map.Map-2.html#Map_Map_2_Filter_System_Func__1__1_System_Boolean__
+  commentId: M:Map.Map`2.Filter(System.Func{`1,`1,System.Boolean})
+  name.vb: Filter(Func(Of TV, TV, Boolean))
+  fullName: Map.Map<TK, TV>.Filter(System.Func<TV, TV, bool>)
+  fullName.vb: Map.Map(Of TK, TV).Filter(System.Func(Of TV, TV, Boolean))
+  nameWithType: Map<TK, TV>.Filter(Func<TV, TV, bool>)
+  nameWithType.vb: Map(Of TK, TV).Filter(Func(Of TV, TV, Boolean))
+- uid: Map.Map`2.Filter*
+  name: Filter
+  href: api/Map.Map-2.html#Map_Map_2_Filter_
+  commentId: Overload:Map.Map`2.Filter
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Filter
+  fullName.vb: Map.Map(Of TK, TV).Filter
+  nameWithType: Map<TK, TV>.Filter
+  nameWithType.vb: Map(Of TK, TV).Filter
+- uid: Map.Map`2.FindKey(System.Func{`0,System.Boolean})
+  name: FindKey(Func<TK, bool>)
+  href: api/Map.Map-2.html#Map_Map_2_FindKey_System_Func__0_System_Boolean__
+  commentId: M:Map.Map`2.FindKey(System.Func{`0,System.Boolean})
+  name.vb: FindKey(Func(Of TK, Boolean))
+  fullName: Map.Map<TK, TV>.FindKey(System.Func<TK, bool>)
+  fullName.vb: Map.Map(Of TK, TV).FindKey(System.Func(Of TK, Boolean))
+  nameWithType: Map<TK, TV>.FindKey(Func<TK, bool>)
+  nameWithType.vb: Map(Of TK, TV).FindKey(Func(Of TK, Boolean))
+- uid: Map.Map`2.FindKey*
+  name: FindKey
+  href: api/Map.Map-2.html#Map_Map_2_FindKey_
+  commentId: Overload:Map.Map`2.FindKey
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.FindKey
+  fullName.vb: Map.Map(Of TK, TV).FindKey
+  nameWithType: Map<TK, TV>.FindKey
+  nameWithType.vb: Map(Of TK, TV).FindKey
+- uid: Map.Map`2.FoldKeys*
+  name: FoldKeys
+  href: api/Map.Map-2.html#Map_Map_2_FoldKeys_
+  commentId: Overload:Map.Map`2.FoldKeys
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.FoldKeys
+  fullName.vb: Map.Map(Of TK, TV).FoldKeys
+  nameWithType: Map<TK, TV>.FoldKeys
+  nameWithType.vb: Map(Of TK, TV).FoldKeys
+- uid: Map.Map`2.FoldKeys``1(``0,System.Func{``0,`0,``0})
+  name: FoldKeys<TState>(TState, Func<TState, TK, TState>)
+  href: api/Map.Map-2.html#Map_Map_2_FoldKeys__1___0_System_Func___0__0___0__
+  commentId: M:Map.Map`2.FoldKeys``1(``0,System.Func{``0,`0,``0})
+  name.vb: FoldKeys(Of TState)(TState, Func(Of TState, TK, TState))
+  fullName: Map.Map<TK, TV>.FoldKeys<TState>(TState, System.Func<TState, TK, TState>)
+  fullName.vb: Map.Map(Of TK, TV).FoldKeys(Of TState)(TState, System.Func(Of TState, TK, TState))
+  nameWithType: Map<TK, TV>.FoldKeys<TState>(TState, Func<TState, TK, TState>)
+  nameWithType.vb: Map(Of TK, TV).FoldKeys(Of TState)(TState, Func(Of TState, TK, TState))
+- uid: Map.Map`2.FoldValues*
+  name: FoldValues
+  href: api/Map.Map-2.html#Map_Map_2_FoldValues_
+  commentId: Overload:Map.Map`2.FoldValues
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.FoldValues
+  fullName.vb: Map.Map(Of TK, TV).FoldValues
+  nameWithType: Map<TK, TV>.FoldValues
+  nameWithType.vb: Map(Of TK, TV).FoldValues
+- uid: Map.Map`2.FoldValues``1(``0,System.Func{``0,`1,``0})
+  name: FoldValues<TState>(TState, Func<TState, TV, TState>)
+  href: api/Map.Map-2.html#Map_Map_2_FoldValues__1___0_System_Func___0__1___0__
+  commentId: M:Map.Map`2.FoldValues``1(``0,System.Func{``0,`1,``0})
+  name.vb: FoldValues(Of TState)(TState, Func(Of TState, TV, TState))
+  fullName: Map.Map<TK, TV>.FoldValues<TState>(TState, System.Func<TState, TV, TState>)
+  fullName.vb: Map.Map(Of TK, TV).FoldValues(Of TState)(TState, System.Func(Of TState, TV, TState))
+  nameWithType: Map<TK, TV>.FoldValues<TState>(TState, Func<TState, TV, TState>)
+  nameWithType.vb: Map(Of TK, TV).FoldValues(Of TState)(TState, Func(Of TState, TV, TState))
+- uid: Map.Map`2.ForEach(System.Action{`0,`1})
+  name: ForEach(Action<TK, TV>)
+  href: api/Map.Map-2.html#Map_Map_2_ForEach_System_Action__0__1__
+  commentId: M:Map.Map`2.ForEach(System.Action{`0,`1})
+  name.vb: ForEach(Action(Of TK, TV))
+  fullName: Map.Map<TK, TV>.ForEach(System.Action<TK, TV>)
+  fullName.vb: Map.Map(Of TK, TV).ForEach(System.Action(Of TK, TV))
+  nameWithType: Map<TK, TV>.ForEach(Action<TK, TV>)
+  nameWithType.vb: Map(Of TK, TV).ForEach(Action(Of TK, TV))
+- uid: Map.Map`2.ForEach*
+  name: ForEach
+  href: api/Map.Map-2.html#Map_Map_2_ForEach_
+  commentId: Overload:Map.Map`2.ForEach
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.ForEach
+  fullName.vb: Map.Map(Of TK, TV).ForEach
+  nameWithType: Map<TK, TV>.ForEach
+  nameWithType.vb: Map(Of TK, TV).ForEach
+- uid: Map.Map`2.Get(`0)
+  name: Get(TK)
+  href: api/Map.Map-2.html#Map_Map_2_Get__0_
+  commentId: M:Map.Map`2.Get(`0)
+  fullName: Map.Map<TK, TV>.Get(TK)
+  fullName.vb: Map.Map(Of TK, TV).Get(TK)
+  nameWithType: Map<TK, TV>.Get(TK)
+  nameWithType.vb: Map(Of TK, TV).Get(TK)
+- uid: Map.Map`2.Get*
+  name: Get
+  href: api/Map.Map-2.html#Map_Map_2_Get_
+  commentId: Overload:Map.Map`2.Get
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Get
+  fullName.vb: Map.Map(Of TK, TV).Get
+  nameWithType: Map<TK, TV>.Get
+  nameWithType.vb: Map(Of TK, TV).Get
+- uid: Map.Map`2.GetEnumerator
+  name: GetEnumerator()
+  href: api/Map.Map-2.html#Map_Map_2_GetEnumerator
+  commentId: M:Map.Map`2.GetEnumerator
+  fullName: Map.Map<TK, TV>.GetEnumerator()
+  fullName.vb: Map.Map(Of TK, TV).GetEnumerator()
+  nameWithType: Map<TK, TV>.GetEnumerator()
+  nameWithType.vb: Map(Of TK, TV).GetEnumerator()
+- uid: Map.Map`2.GetEnumerator*
+  name: GetEnumerator
+  href: api/Map.Map-2.html#Map_Map_2_GetEnumerator_
+  commentId: Overload:Map.Map`2.GetEnumerator
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.GetEnumerator
+  fullName.vb: Map.Map(Of TK, TV).GetEnumerator
+  nameWithType: Map<TK, TV>.GetEnumerator
+  nameWithType.vb: Map(Of TK, TV).GetEnumerator
+- uid: Map.Map`2.GetHashCode
+  name: GetHashCode()
+  href: api/Map.Map-2.html#Map_Map_2_GetHashCode
+  commentId: M:Map.Map`2.GetHashCode
+  fullName: Map.Map<TK, TV>.GetHashCode()
+  fullName.vb: Map.Map(Of TK, TV).GetHashCode()
+  nameWithType: Map<TK, TV>.GetHashCode()
+  nameWithType.vb: Map(Of TK, TV).GetHashCode()
+- uid: Map.Map`2.GetHashCode*
+  name: GetHashCode
+  href: api/Map.Map-2.html#Map_Map_2_GetHashCode_
+  commentId: Overload:Map.Map`2.GetHashCode
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.GetHashCode
+  fullName.vb: Map.Map(Of TK, TV).GetHashCode
+  nameWithType: Map<TK, TV>.GetHashCode
+  nameWithType.vb: Map(Of TK, TV).GetHashCode
+- uid: Map.Map`2.IsEmpty
+  name: IsEmpty
+  href: api/Map.Map-2.html#Map_Map_2_IsEmpty
+  commentId: P:Map.Map`2.IsEmpty
+  fullName: Map.Map<TK, TV>.IsEmpty
+  fullName.vb: Map.Map(Of TK, TV).IsEmpty
+  nameWithType: Map<TK, TV>.IsEmpty
+  nameWithType.vb: Map(Of TK, TV).IsEmpty
+- uid: Map.Map`2.IsEmpty*
+  name: IsEmpty
+  href: api/Map.Map-2.html#Map_Map_2_IsEmpty_
+  commentId: Overload:Map.Map`2.IsEmpty
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.IsEmpty
+  fullName.vb: Map.Map(Of TK, TV).IsEmpty
+  nameWithType: Map<TK, TV>.IsEmpty
+  nameWithType.vb: Map(Of TK, TV).IsEmpty
+- uid: Map.Map`2.Item(`0)
+  name: this[TK]
+  href: api/Map.Map-2.html#Map_Map_2_Item__0_
+  commentId: P:Map.Map`2.Item(`0)
+  name.vb: this[](TK)
+  fullName: Map.Map<TK, TV>.this[TK]
+  fullName.vb: Map.Map(Of TK, TV).this[](TK)
+  nameWithType: Map<TK, TV>.this[TK]
+  nameWithType.vb: Map(Of TK, TV).this[](TK)
+- uid: Map.Map`2.Item*
+  name: this
+  href: api/Map.Map-2.html#Map_Map_2_Item_
+  commentId: Overload:Map.Map`2.Item
+  isSpec: "True"
+  name.vb: this[]
+  fullName: Map.Map<TK, TV>.this
+  fullName.vb: Map.Map(Of TK, TV).this[]
+  nameWithType: Map<TK, TV>.this
+  nameWithType.vb: Map(Of TK, TV).this[]
+- uid: Map.Map`2.Iter(System.Func{`0,`1,System.Boolean})
+  name: Iter(Func<TK, TV, bool>)
+  href: api/Map.Map-2.html#Map_Map_2_Iter_System_Func__0__1_System_Boolean__
+  commentId: M:Map.Map`2.Iter(System.Func{`0,`1,System.Boolean})
+  name.vb: Iter(Func(Of TK, TV, Boolean))
+  fullName: Map.Map<TK, TV>.Iter(System.Func<TK, TV, bool>)
+  fullName.vb: Map.Map(Of TK, TV).Iter(System.Func(Of TK, TV, Boolean))
+  nameWithType: Map<TK, TV>.Iter(Func<TK, TV, bool>)
+  nameWithType.vb: Map(Of TK, TV).Iter(Func(Of TK, TV, Boolean))
+- uid: Map.Map`2.Iter*
+  name: Iter
+  href: api/Map.Map-2.html#Map_Map_2_Iter_
+  commentId: Overload:Map.Map`2.Iter
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Iter
+  fullName.vb: Map.Map(Of TK, TV).Iter
+  nameWithType: Map<TK, TV>.Iter
+  nameWithType.vb: Map(Of TK, TV).Iter
+- uid: Map.Map`2.Keys
+  name: Keys
+  href: api/Map.Map-2.html#Map_Map_2_Keys
+  commentId: P:Map.Map`2.Keys
+  fullName: Map.Map<TK, TV>.Keys
+  fullName.vb: Map.Map(Of TK, TV).Keys
+  nameWithType: Map<TK, TV>.Keys
+  nameWithType.vb: Map(Of TK, TV).Keys
+- uid: Map.Map`2.Keys*
+  name: Keys
+  href: api/Map.Map-2.html#Map_Map_2_Keys_
+  commentId: Overload:Map.Map`2.Keys
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Keys
+  fullName.vb: Map.Map(Of TK, TV).Keys
+  nameWithType: Map<TK, TV>.Keys
+  nameWithType.vb: Map(Of TK, TV).Keys
+- uid: Map.Map`2.MapCar*
+  name: MapCar
+  href: api/Map.Map-2.html#Map_Map_2_MapCar_
+  commentId: Overload:Map.Map`2.MapCar
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.MapCar
+  fullName.vb: Map.Map(Of TK, TV).MapCar
+  nameWithType: Map<TK, TV>.MapCar
+  nameWithType.vb: Map(Of TK, TV).MapCar
+- uid: Map.Map`2.MapCar``2(System.Func{`0,`1,System.ValueTuple{``0,``1}},System.Collections.Generic.IEqualityComparer{``0})
+  name: MapCar<NK, NV>(Func<TK, TV, (NK, NV)>, IEqualityComparer<NK>?)
+  href: api/Map.Map-2.html#Map_Map_2_MapCar__2_System_Func__0__1_System_ValueTuple___0___1___System_Collections_Generic_IEqualityComparer___0__
+  commentId: M:Map.Map`2.MapCar``2(System.Func{`0,`1,System.ValueTuple{``0,``1}},System.Collections.Generic.IEqualityComparer{``0})
+  name.vb: MapCar(Of NK, NV)(Func(Of TK, TV, (NK, NV)), IEqualityComparer(Of NK))
+  fullName: Map.Map<TK, TV>.MapCar<NK, NV>(System.Func<TK, TV, (NK, NV)>, System.Collections.Generic.IEqualityComparer<NK>?)
+  fullName.vb: Map.Map(Of TK, TV).MapCar(Of NK, NV)(System.Func(Of TK, TV, (NK, NV)), System.Collections.Generic.IEqualityComparer(Of NK))
+  nameWithType: Map<TK, TV>.MapCar<NK, NV>(Func<TK, TV, (NK, NV)>, IEqualityComparer<NK>?)
+  nameWithType.vb: Map(Of TK, TV).MapCar(Of NK, NV)(Func(Of TK, TV, (NK, NV)), IEqualityComparer(Of NK))
+- uid: Map.Map`2.Merge(Map.Map{`0,`1})
+  name: Merge(Map<TK, TV>)
+  href: api/Map.Map-2.html#Map_Map_2_Merge_Map_Map__0__1__
+  commentId: M:Map.Map`2.Merge(Map.Map{`0,`1})
+  name.vb: Merge(Map(Of TK, TV))
+  fullName: Map.Map<TK, TV>.Merge(Map.Map<TK, TV>)
+  fullName.vb: Map.Map(Of TK, TV).Merge(Map.Map(Of TK, TV))
+  nameWithType: Map<TK, TV>.Merge(Map<TK, TV>)
+  nameWithType.vb: Map(Of TK, TV).Merge(Map(Of TK, TV))
+- uid: Map.Map`2.Merge(Map.Map{`0,`1},System.Func{`0,`1,`1,`1})
+  name: Merge(Map<TK, TV>, Func<TK, TV, TV, TV>?)
+  href: api/Map.Map-2.html#Map_Map_2_Merge_Map_Map__0__1__System_Func__0__1__1__1__
+  commentId: M:Map.Map`2.Merge(Map.Map{`0,`1},System.Func{`0,`1,`1,`1})
+  name.vb: Merge(Map(Of TK, TV), Func(Of TK, TV, TV, TV))
+  fullName: Map.Map<TK, TV>.Merge(Map.Map<TK, TV>, System.Func<TK, TV, TV, TV>?)
+  fullName.vb: Map.Map(Of TK, TV).Merge(Map.Map(Of TK, TV), System.Func(Of TK, TV, TV, TV))
+  nameWithType: Map<TK, TV>.Merge(Map<TK, TV>, Func<TK, TV, TV, TV>?)
+  nameWithType.vb: Map(Of TK, TV).Merge(Map(Of TK, TV), Func(Of TK, TV, TV, TV))
+- uid: Map.Map`2.Merge*
+  name: Merge
+  href: api/Map.Map-2.html#Map_Map_2_Merge_
+  commentId: Overload:Map.Map`2.Merge
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Merge
+  fullName.vb: Map.Map(Of TK, TV).Merge
+  nameWithType: Map<TK, TV>.Merge
+  nameWithType.vb: Map(Of TK, TV).Merge
+- uid: Map.Map`2.Mutate(System.Action{Map.TransientMap{`0,`1}})
+  name: Mutate(Action<TransientMap<TK, TV>>)
+  href: api/Map.Map-2.html#Map_Map_2_Mutate_System_Action_Map_TransientMap__0__1___
+  commentId: M:Map.Map`2.Mutate(System.Action{Map.TransientMap{`0,`1}})
+  name.vb: Mutate(Action(Of TransientMap(Of TK, TV)))
+  fullName: Map.Map<TK, TV>.Mutate(System.Action<Map.TransientMap<TK, TV>>)
+  fullName.vb: Map.Map(Of TK, TV).Mutate(System.Action(Of Map.TransientMap(Of TK, TV)))
+  nameWithType: Map<TK, TV>.Mutate(Action<TransientMap<TK, TV>>)
+  nameWithType.vb: Map(Of TK, TV).Mutate(Action(Of TransientMap(Of TK, TV)))
+- uid: Map.Map`2.Mutate*
+  name: Mutate
+  href: api/Map.Map-2.html#Map_Map_2_Mutate_
+  commentId: Overload:Map.Map`2.Mutate
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Mutate
+  fullName.vb: Map.Map(Of TK, TV).Mutate
+  nameWithType: Map<TK, TV>.Mutate
+  nameWithType.vb: Map(Of TK, TV).Mutate
+- uid: Map.Map`2.Remove(`0)
+  name: Remove(TK)
+  href: api/Map.Map-2.html#Map_Map_2_Remove__0_
+  commentId: M:Map.Map`2.Remove(`0)
+  fullName: Map.Map<TK, TV>.Remove(TK)
+  fullName.vb: Map.Map(Of TK, TV).Remove(TK)
+  nameWithType: Map<TK, TV>.Remove(TK)
+  nameWithType.vb: Map(Of TK, TV).Remove(TK)
+- uid: Map.Map`2.Remove*
+  name: Remove
+  href: api/Map.Map-2.html#Map_Map_2_Remove_
+  commentId: Overload:Map.Map`2.Remove
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Remove
+  fullName.vb: Map.Map(Of TK, TV).Remove
+  nameWithType: Map<TK, TV>.Remove
+  nameWithType.vb: Map(Of TK, TV).Remove
+- uid: Map.Map`2.ToTransient
+  name: ToTransient()
+  href: api/Map.Map-2.html#Map_Map_2_ToTransient
+  commentId: M:Map.Map`2.ToTransient
+  fullName: Map.Map<TK, TV>.ToTransient()
+  fullName.vb: Map.Map(Of TK, TV).ToTransient()
+  nameWithType: Map<TK, TV>.ToTransient()
+  nameWithType.vb: Map(Of TK, TV).ToTransient()
+- uid: Map.Map`2.ToTransient*
+  name: ToTransient
+  href: api/Map.Map-2.html#Map_Map_2_ToTransient_
+  commentId: Overload:Map.Map`2.ToTransient
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.ToTransient
+  fullName.vb: Map.Map(Of TK, TV).ToTransient
+  nameWithType: Map<TK, TV>.ToTransient
+  nameWithType.vb: Map(Of TK, TV).ToTransient
+- uid: Map.Map`2.TryGetValue(`0,`1@)
+  name: TryGetValue(TK, out TV)
+  href: api/Map.Map-2.html#Map_Map_2_TryGetValue__0__1__
+  commentId: M:Map.Map`2.TryGetValue(`0,`1@)
+  name.vb: TryGetValue(TK, TV)
+  fullName: Map.Map<TK, TV>.TryGetValue(TK, out TV)
+  fullName.vb: Map.Map(Of TK, TV).TryGetValue(TK, TV)
+  nameWithType: Map<TK, TV>.TryGetValue(TK, out TV)
+  nameWithType.vb: Map(Of TK, TV).TryGetValue(TK, TV)
+- uid: Map.Map`2.TryGetValue*
+  name: TryGetValue
+  href: api/Map.Map-2.html#Map_Map_2_TryGetValue_
+  commentId: Overload:Map.Map`2.TryGetValue
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.TryGetValue
+  fullName.vb: Map.Map(Of TK, TV).TryGetValue
+  nameWithType: Map<TK, TV>.TryGetValue
+  nameWithType.vb: Map(Of TK, TV).TryGetValue
+- uid: Map.Map`2.Values
+  name: Values
+  href: api/Map.Map-2.html#Map_Map_2_Values
+  commentId: P:Map.Map`2.Values
+  fullName: Map.Map<TK, TV>.Values
+  fullName.vb: Map.Map(Of TK, TV).Values
+  nameWithType: Map<TK, TV>.Values
+  nameWithType.vb: Map(Of TK, TV).Values
+- uid: Map.Map`2.Values*
+  name: Values
+  href: api/Map.Map-2.html#Map_Map_2_Values_
+  commentId: Overload:Map.Map`2.Values
+  isSpec: "True"
+  fullName: Map.Map<TK, TV>.Values
+  fullName.vb: Map.Map(Of TK, TV).Values
+  nameWithType: Map<TK, TV>.Values
+  nameWithType.vb: Map(Of TK, TV).Values
+- uid: Map.NodeBase
+  name: NodeBase
+  href: api/Map.NodeBase.html
+  commentId: T:Map.NodeBase
+  fullName: Map.NodeBase
+  nameWithType: NodeBase
+- uid: Map.NodeBase.Map
+  name: Map
+  href: api/Map.NodeBase.html#Map_NodeBase_Map
+  commentId: F:Map.NodeBase.Map
+  fullName: Map.NodeBase.Map
+  nameWithType: NodeBase.Map
+- uid: Map.NodeBase.Meta
+  name: Meta
+  href: api/Map.NodeBase.html#Map_NodeBase_Meta
+  commentId: F:Map.NodeBase.Meta
+  fullName: Map.NodeBase.Meta
+  nameWithType: NodeBase.Meta
+- uid: Map.OwnerId
+  name: OwnerId
+  href: api/Map.OwnerId.html
+  commentId: T:Map.OwnerId
+  fullName: Map.OwnerId
+  nameWithType: OwnerId
+- uid: Map.OwnerId.Next
+  name: Next()
+  href: api/Map.OwnerId.html#Map_OwnerId_Next
+  commentId: M:Map.OwnerId.Next
+  fullName: Map.OwnerId.Next()
+  nameWithType: OwnerId.Next()
+- uid: Map.OwnerId.Next*
+  name: Next
+  href: api/Map.OwnerId.html#Map_OwnerId_Next_
+  commentId: Overload:Map.OwnerId.Next
+  isSpec: "True"
+  fullName: Map.OwnerId.Next
+  nameWithType: OwnerId.Next
+- uid: Map.OwnerId.None
+  name: None
+  href: api/Map.OwnerId.html#Map_OwnerId_None
+  commentId: F:Map.OwnerId.None
+  fullName: Map.OwnerId.None
+  nameWithType: OwnerId.None
+- uid: Map.TransientMap`2
+  name: TransientMap<TK, TV>
+  href: api/Map.TransientMap-2.html
+  commentId: T:Map.TransientMap`2
+  name.vb: TransientMap(Of TK, TV)
+  fullName: Map.TransientMap<TK, TV>
+  fullName.vb: Map.TransientMap(Of TK, TV)
+  nameWithType: TransientMap<TK, TV>
+  nameWithType.vb: TransientMap(Of TK, TV)
+- uid: Map.TransientMap`2.Add(`0,`1)
+  name: Add(TK, TV)
+  href: api/Map.TransientMap-2.html#Map_TransientMap_2_Add__0__1_
+  commentId: M:Map.TransientMap`2.Add(`0,`1)
+  fullName: Map.TransientMap<TK, TV>.Add(TK, TV)
+  fullName.vb: Map.TransientMap(Of TK, TV).Add(TK, TV)
+  nameWithType: TransientMap<TK, TV>.Add(TK, TV)
+  nameWithType.vb: TransientMap(Of TK, TV).Add(TK, TV)
+- uid: Map.TransientMap`2.Add*
+  name: Add
+  href: api/Map.TransientMap-2.html#Map_TransientMap_2_Add_
+  commentId: Overload:Map.TransientMap`2.Add
+  isSpec: "True"
+  fullName: Map.TransientMap<TK, TV>.Add
+  fullName.vb: Map.TransientMap(Of TK, TV).Add
+  nameWithType: TransientMap<TK, TV>.Add
+  nameWithType.vb: TransientMap(Of TK, TV).Add
+- uid: Map.TransientMap`2.Remove(`0)
+  name: Remove(TK)
+  href: api/Map.TransientMap-2.html#Map_TransientMap_2_Remove__0_
+  commentId: M:Map.TransientMap`2.Remove(`0)
+  fullName: Map.TransientMap<TK, TV>.Remove(TK)
+  fullName.vb: Map.TransientMap(Of TK, TV).Remove(TK)
+  nameWithType: TransientMap<TK, TV>.Remove(TK)
+  nameWithType.vb: TransientMap(Of TK, TV).Remove(TK)
+- uid: Map.TransientMap`2.Remove*
+  name: Remove
+  href: api/Map.TransientMap-2.html#Map_TransientMap_2_Remove_
+  commentId: Overload:Map.TransientMap`2.Remove
+  isSpec: "True"
+  fullName: Map.TransientMap<TK, TV>.Remove
+  fullName.vb: Map.TransientMap(Of TK, TV).Remove
+  nameWithType: TransientMap<TK, TV>.Remove
+  nameWithType.vb: TransientMap(Of TK, TV).Remove
+- uid: Map.TransientMap`2.ToImmutable
+  name: ToImmutable()
+  href: api/Map.TransientMap-2.html#Map_TransientMap_2_ToImmutable
+  commentId: M:Map.TransientMap`2.ToImmutable
+  fullName: Map.TransientMap<TK, TV>.ToImmutable()
+  fullName.vb: Map.TransientMap(Of TK, TV).ToImmutable()
+  nameWithType: TransientMap<TK, TV>.ToImmutable()
+  nameWithType.vb: TransientMap(Of TK, TV).ToImmutable()
+- uid: Map.TransientMap`2.ToImmutable*
+  name: ToImmutable
+  href: api/Map.TransientMap-2.html#Map_TransientMap_2_ToImmutable_
+  commentId: Overload:Map.TransientMap`2.ToImmutable
+  isSpec: "True"
+  fullName: Map.TransientMap<TK, TV>.ToImmutable
+  fullName.vb: Map.TransientMap(Of TK, TV).ToImmutable
+  nameWithType: TransientMap<TK, TV>.ToImmutable
+  nameWithType.vb: TransientMap(Of TK, TV).ToImmutable
+- uid: Map.TransientMap`2.TryGetValue(`0,`1@)
+  name: TryGetValue(TK, out TV)
+  href: api/Map.TransientMap-2.html#Map_TransientMap_2_TryGetValue__0__1__
+  commentId: M:Map.TransientMap`2.TryGetValue(`0,`1@)
+  name.vb: TryGetValue(TK, TV)
+  fullName: Map.TransientMap<TK, TV>.TryGetValue(TK, out TV)
+  fullName.vb: Map.TransientMap(Of TK, TV).TryGetValue(TK, TV)
+  nameWithType: TransientMap<TK, TV>.TryGetValue(TK, out TV)
+  nameWithType.vb: TransientMap(Of TK, TV).TryGetValue(TK, TV)
+- uid: Map.TransientMap`2.TryGetValue*
+  name: TryGetValue
+  href: api/Map.TransientMap-2.html#Map_TransientMap_2_TryGetValue_
+  commentId: Overload:Map.TransientMap`2.TryGetValue
+  isSpec: "True"
+  fullName: Map.TransientMap<TK, TV>.TryGetValue
+  fullName.vb: Map.TransientMap(Of TK, TV).TryGetValue
+  nameWithType: TransientMap<TK, TV>.TryGetValue
+  nameWithType.vb: TransientMap(Of TK, TV).TryGetValue
+- uid: Tests
+  name: Tests
+  href: api/Tests.html
+  commentId: N:Tests
+  fullName: Tests
+  nameWithType: Tests
+- uid: Tests.MapTests
+  name: MapTests
+  href: api/Tests.MapTests.html
+  commentId: T:Tests.MapTests
+  fullName: Tests.MapTests
+  nameWithType: MapTests
+- uid: Tests.MapTests.FuzzTest_DifferentialWithImmutableDictionary
+  name: FuzzTest_DifferentialWithImmutableDictionary()
+  href: api/Tests.MapTests.html#Tests_MapTests_FuzzTest_DifferentialWithImmutableDictionary
+  commentId: M:Tests.MapTests.FuzzTest_DifferentialWithImmutableDictionary
+  fullName: Tests.MapTests.FuzzTest_DifferentialWithImmutableDictionary()
+  nameWithType: MapTests.FuzzTest_DifferentialWithImmutableDictionary()
+- uid: Tests.MapTests.FuzzTest_DifferentialWithImmutableDictionary*
+  name: FuzzTest_DifferentialWithImmutableDictionary
+  href: api/Tests.MapTests.html#Tests_MapTests_FuzzTest_DifferentialWithImmutableDictionary_
+  commentId: Overload:Tests.MapTests.FuzzTest_DifferentialWithImmutableDictionary
+  isSpec: "True"
+  fullName: Tests.MapTests.FuzzTest_DifferentialWithImmutableDictionary
+  nameWithType: MapTests.FuzzTest_DifferentialWithImmutableDictionary
+- uid: Tests.MapTests.RegularOps_AddAndSet_ShouldInsertAndModifyContiguously
+  name: RegularOps_AddAndSet_ShouldInsertAndModifyContiguously()
+  href: api/Tests.MapTests.html#Tests_MapTests_RegularOps_AddAndSet_ShouldInsertAndModifyContiguously
+  commentId: M:Tests.MapTests.RegularOps_AddAndSet_ShouldInsertAndModifyContiguously
+  fullName: Tests.MapTests.RegularOps_AddAndSet_ShouldInsertAndModifyContiguously()
+  nameWithType: MapTests.RegularOps_AddAndSet_ShouldInsertAndModifyContiguously()
+- uid: Tests.MapTests.RegularOps_AddAndSet_ShouldInsertAndModifyContiguously*
+  name: RegularOps_AddAndSet_ShouldInsertAndModifyContiguously
+  href: api/Tests.MapTests.html#Tests_MapTests_RegularOps_AddAndSet_ShouldInsertAndModifyContiguously_
+  commentId: Overload:Tests.MapTests.RegularOps_AddAndSet_ShouldInsertAndModifyContiguously
+  isSpec: "True"
+  fullName: Tests.MapTests.RegularOps_AddAndSet_ShouldInsertAndModifyContiguously
+  nameWithType: MapTests.RegularOps_AddAndSet_ShouldInsertAndModifyContiguously
+- uid: Tests.MapTests.RegularOps_EmptyMap_ShouldBehaveSanely
+  name: RegularOps_EmptyMap_ShouldBehaveSanely()
+  href: api/Tests.MapTests.html#Tests_MapTests_RegularOps_EmptyMap_ShouldBehaveSanely
+  commentId: M:Tests.MapTests.RegularOps_EmptyMap_ShouldBehaveSanely
+  fullName: Tests.MapTests.RegularOps_EmptyMap_ShouldBehaveSanely()
+  nameWithType: MapTests.RegularOps_EmptyMap_ShouldBehaveSanely()
+- uid: Tests.MapTests.RegularOps_EmptyMap_ShouldBehaveSanely*
+  name: RegularOps_EmptyMap_ShouldBehaveSanely
+  href: api/Tests.MapTests.html#Tests_MapTests_RegularOps_EmptyMap_ShouldBehaveSanely_
+  commentId: Overload:Tests.MapTests.RegularOps_EmptyMap_ShouldBehaveSanely
+  isSpec: "True"
+  fullName: Tests.MapTests.RegularOps_EmptyMap_ShouldBehaveSanely
+  nameWithType: MapTests.RegularOps_EmptyMap_ShouldBehaveSanely
+- uid: Tests.MapTests.RegularOps_Remove_ShouldDeleteAndTriggerCompaction
+  name: RegularOps_Remove_ShouldDeleteAndTriggerCompaction()
+  href: api/Tests.MapTests.html#Tests_MapTests_RegularOps_Remove_ShouldDeleteAndTriggerCompaction
+  commentId: M:Tests.MapTests.RegularOps_Remove_ShouldDeleteAndTriggerCompaction
+  fullName: Tests.MapTests.RegularOps_Remove_ShouldDeleteAndTriggerCompaction()
+  nameWithType: MapTests.RegularOps_Remove_ShouldDeleteAndTriggerCompaction()
+- uid: Tests.MapTests.RegularOps_Remove_ShouldDeleteAndTriggerCompaction*
+  name: RegularOps_Remove_ShouldDeleteAndTriggerCompaction
+  href: api/Tests.MapTests.html#Tests_MapTests_RegularOps_Remove_ShouldDeleteAndTriggerCompaction_
+  commentId: Overload:Tests.MapTests.RegularOps_Remove_ShouldDeleteAndTriggerCompaction
+  isSpec: "True"
+  fullName: Tests.MapTests.RegularOps_Remove_ShouldDeleteAndTriggerCompaction
+  nameWithType: MapTests.RegularOps_Remove_ShouldDeleteAndTriggerCompaction
+- uid: Tests.MapTests.TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze
+  name: TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze()
+  href: api/Tests.MapTests.html#Tests_MapTests_TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze
+  commentId: M:Tests.MapTests.TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze
+  fullName: Tests.MapTests.TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze()
+  nameWithType: MapTests.TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze()
+- uid: Tests.MapTests.TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze*
+  name: TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze
+  href: api/Tests.MapTests.html#Tests_MapTests_TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze_
+  commentId: Overload:Tests.MapTests.TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze
+  isSpec: "True"
+  fullName: Tests.MapTests.TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze
+  nameWithType: MapTests.TransientOps_ShouldMutateInPlaceAndIsolateOnFreeze
+- uid: Tests.PersistentMapMergeTests
+  name: PersistentMapMergeTests
+  href: api/Tests.PersistentMapMergeTests.html
+  commentId: T:Tests.PersistentMapMergeTests
+  fullName: Tests.PersistentMapMergeTests
+  nameWithType: PersistentMapMergeTests
+- uid: Tests.PersistentMapMergeTests.MergeOverlap
+  name: MergeOverlap()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_MergeOverlap
+  commentId: M:Tests.PersistentMapMergeTests.MergeOverlap
+  fullName: Tests.PersistentMapMergeTests.MergeOverlap()
+  nameWithType: PersistentMapMergeTests.MergeOverlap()
+- uid: Tests.PersistentMapMergeTests.MergeOverlap*
+  name: MergeOverlap
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_MergeOverlap_
+  commentId: Overload:Tests.PersistentMapMergeTests.MergeOverlap
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.MergeOverlap
+  nameWithType: PersistentMapMergeTests.MergeOverlap
+- uid: Tests.PersistentMapMergeTests.Merge_CustomThunk_CombinesValues
+  name: Merge_CustomThunk_CombinesValues()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_CustomThunk_CombinesValues
+  commentId: M:Tests.PersistentMapMergeTests.Merge_CustomThunk_CombinesValues
+  fullName: Tests.PersistentMapMergeTests.Merge_CustomThunk_CombinesValues()
+  nameWithType: PersistentMapMergeTests.Merge_CustomThunk_CombinesValues()
+- uid: Tests.PersistentMapMergeTests.Merge_CustomThunk_CombinesValues*
+  name: Merge_CustomThunk_CombinesValues
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_CustomThunk_CombinesValues_
+  commentId: Overload:Tests.PersistentMapMergeTests.Merge_CustomThunk_CombinesValues
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.Merge_CustomThunk_CombinesValues
+  nameWithType: PersistentMapMergeTests.Merge_CustomThunk_CombinesValues
+- uid: Tests.PersistentMapMergeTests.Merge_DeepStructuralOverlap_MaintainsTrieIntegrity
+  name: Merge_DeepStructuralOverlap_MaintainsTrieIntegrity()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_DeepStructuralOverlap_MaintainsTrieIntegrity
+  commentId: M:Tests.PersistentMapMergeTests.Merge_DeepStructuralOverlap_MaintainsTrieIntegrity
+  fullName: Tests.PersistentMapMergeTests.Merge_DeepStructuralOverlap_MaintainsTrieIntegrity()
+  nameWithType: PersistentMapMergeTests.Merge_DeepStructuralOverlap_MaintainsTrieIntegrity()
+- uid: Tests.PersistentMapMergeTests.Merge_DeepStructuralOverlap_MaintainsTrieIntegrity*
+  name: Merge_DeepStructuralOverlap_MaintainsTrieIntegrity
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_DeepStructuralOverlap_MaintainsTrieIntegrity_
+  commentId: Overload:Tests.PersistentMapMergeTests.Merge_DeepStructuralOverlap_MaintainsTrieIntegrity
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.Merge_DeepStructuralOverlap_MaintainsTrieIntegrity
+  nameWithType: PersistentMapMergeTests.Merge_DeepStructuralOverlap_MaintainsTrieIntegrity
+- uid: Tests.PersistentMapMergeTests.Merge_DefaultStrategy_OverwritesWithRightValue
+  name: Merge_DefaultStrategy_OverwritesWithRightValue()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_DefaultStrategy_OverwritesWithRightValue
+  commentId: M:Tests.PersistentMapMergeTests.Merge_DefaultStrategy_OverwritesWithRightValue
+  fullName: Tests.PersistentMapMergeTests.Merge_DefaultStrategy_OverwritesWithRightValue()
+  nameWithType: PersistentMapMergeTests.Merge_DefaultStrategy_OverwritesWithRightValue()
+- uid: Tests.PersistentMapMergeTests.Merge_DefaultStrategy_OverwritesWithRightValue*
+  name: Merge_DefaultStrategy_OverwritesWithRightValue
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_DefaultStrategy_OverwritesWithRightValue_
+  commentId: Overload:Tests.PersistentMapMergeTests.Merge_DefaultStrategy_OverwritesWithRightValue
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.Merge_DefaultStrategy_OverwritesWithRightValue
+  nameWithType: PersistentMapMergeTests.Merge_DefaultStrategy_OverwritesWithRightValue
+- uid: Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_ResolvesCorrectly
+  name: Merge_HashCollisionNodes_ResolvesCorrectly()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_HashCollisionNodes_ResolvesCorrectly
+  commentId: M:Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_ResolvesCorrectly
+  fullName: Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_ResolvesCorrectly()
+  nameWithType: PersistentMapMergeTests.Merge_HashCollisionNodes_ResolvesCorrectly()
+- uid: Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_ResolvesCorrectly*
+  name: Merge_HashCollisionNodes_ResolvesCorrectly
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_HashCollisionNodes_ResolvesCorrectly_
+  commentId: Overload:Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_ResolvesCorrectly
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_ResolvesCorrectly
+  nameWithType: PersistentMapMergeTests.Merge_HashCollisionNodes_ResolvesCorrectly
+- uid: Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly
+  name: Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly
+  commentId: M:Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly
+  fullName: Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly()
+  nameWithType: PersistentMapMergeTests.Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly()
+- uid: Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly*
+  name: Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly_
+  commentId: Overload:Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly
+  nameWithType: PersistentMapMergeTests.Merge_HashCollisionNodes_WithCustomThunk_ResolvesCorrectly
+- uid: Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_CustomThunk
+  name: Merge_LargeTrees_MatchesOracle_CustomThunk()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_LargeTrees_MatchesOracle_CustomThunk
+  commentId: M:Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_CustomThunk
+  fullName: Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_CustomThunk()
+  nameWithType: PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_CustomThunk()
+- uid: Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_CustomThunk*
+  name: Merge_LargeTrees_MatchesOracle_CustomThunk
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_LargeTrees_MatchesOracle_CustomThunk_
+  commentId: Overload:Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_CustomThunk
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_CustomThunk
+  nameWithType: PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_CustomThunk
+- uid: Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_PreferRight
+  name: Merge_LargeTrees_MatchesOracle_PreferRight()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_LargeTrees_MatchesOracle_PreferRight
+  commentId: M:Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_PreferRight
+  fullName: Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_PreferRight()
+  nameWithType: PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_PreferRight()
+- uid: Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_PreferRight*
+  name: Merge_LargeTrees_MatchesOracle_PreferRight
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_LargeTrees_MatchesOracle_PreferRight_
+  commentId: Overload:Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_PreferRight
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_PreferRight
+  nameWithType: PersistentMapMergeTests.Merge_LargeTrees_MatchesOracle_PreferRight
+- uid: Tests.PersistentMapMergeTests.Merge_NoOverlappingKeys_CombinesAllElements
+  name: Merge_NoOverlappingKeys_CombinesAllElements()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_NoOverlappingKeys_CombinesAllElements
+  commentId: M:Tests.PersistentMapMergeTests.Merge_NoOverlappingKeys_CombinesAllElements
+  fullName: Tests.PersistentMapMergeTests.Merge_NoOverlappingKeys_CombinesAllElements()
+  nameWithType: PersistentMapMergeTests.Merge_NoOverlappingKeys_CombinesAllElements()
+- uid: Tests.PersistentMapMergeTests.Merge_NoOverlappingKeys_CombinesAllElements*
+  name: Merge_NoOverlappingKeys_CombinesAllElements
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_NoOverlappingKeys_CombinesAllElements_
+  commentId: Overload:Tests.PersistentMapMergeTests.Merge_NoOverlappingKeys_CombinesAllElements
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.Merge_NoOverlappingKeys_CombinesAllElements
+  nameWithType: PersistentMapMergeTests.Merge_NoOverlappingKeys_CombinesAllElements
+- uid: Tests.PersistentMapMergeTests.Merge_PreferLeftThunk_KeepsLeftValueOnConflict
+  name: Merge_PreferLeftThunk_KeepsLeftValueOnConflict()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_PreferLeftThunk_KeepsLeftValueOnConflict
+  commentId: M:Tests.PersistentMapMergeTests.Merge_PreferLeftThunk_KeepsLeftValueOnConflict
+  fullName: Tests.PersistentMapMergeTests.Merge_PreferLeftThunk_KeepsLeftValueOnConflict()
+  nameWithType: PersistentMapMergeTests.Merge_PreferLeftThunk_KeepsLeftValueOnConflict()
+- uid: Tests.PersistentMapMergeTests.Merge_PreferLeftThunk_KeepsLeftValueOnConflict*
+  name: Merge_PreferLeftThunk_KeepsLeftValueOnConflict
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_PreferLeftThunk_KeepsLeftValueOnConflict_
+  commentId: Overload:Tests.PersistentMapMergeTests.Merge_PreferLeftThunk_KeepsLeftValueOnConflict
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.Merge_PreferLeftThunk_KeepsLeftValueOnConflict
+  nameWithType: PersistentMapMergeTests.Merge_PreferLeftThunk_KeepsLeftValueOnConflict
+- uid: Tests.PersistentMapMergeTests.Merge_WithEmptyMaps_ReturnsCorrectResult
+  name: Merge_WithEmptyMaps_ReturnsCorrectResult()
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_WithEmptyMaps_ReturnsCorrectResult
+  commentId: M:Tests.PersistentMapMergeTests.Merge_WithEmptyMaps_ReturnsCorrectResult
+  fullName: Tests.PersistentMapMergeTests.Merge_WithEmptyMaps_ReturnsCorrectResult()
+  nameWithType: PersistentMapMergeTests.Merge_WithEmptyMaps_ReturnsCorrectResult()
+- uid: Tests.PersistentMapMergeTests.Merge_WithEmptyMaps_ReturnsCorrectResult*
+  name: Merge_WithEmptyMaps_ReturnsCorrectResult
+  href: api/Tests.PersistentMapMergeTests.html#Tests_PersistentMapMergeTests_Merge_WithEmptyMaps_ReturnsCorrectResult_
+  commentId: Overload:Tests.PersistentMapMergeTests.Merge_WithEmptyMaps_ReturnsCorrectResult
+  isSpec: "True"
+  fullName: Tests.PersistentMapMergeTests.Merge_WithEmptyMaps_ReturnsCorrectResult
+  nameWithType: PersistentMapMergeTests.Merge_WithEmptyMaps_ReturnsCorrectResult
+- uid: Tests.PersistentMapSimpleLargeTests
+  name: PersistentMapSimpleLargeTests
+  href: api/Tests.PersistentMapSimpleLargeTests.html
+  commentId: T:Tests.PersistentMapSimpleLargeTests
+  fullName: Tests.PersistentMapSimpleLargeTests
+  nameWithType: PersistentMapSimpleLargeTests
+- uid: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_AbsolutelyNoKeyOverlap
+  name: Merge_LargeData_AbsolutelyNoKeyOverlap()
+  href: api/Tests.PersistentMapSimpleLargeTests.html#Tests_PersistentMapSimpleLargeTests_Merge_LargeData_AbsolutelyNoKeyOverlap
+  commentId: M:Tests.PersistentMapSimpleLargeTests.Merge_LargeData_AbsolutelyNoKeyOverlap
+  fullName: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_AbsolutelyNoKeyOverlap()
+  nameWithType: PersistentMapSimpleLargeTests.Merge_LargeData_AbsolutelyNoKeyOverlap()
+- uid: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_AbsolutelyNoKeyOverlap*
+  name: Merge_LargeData_AbsolutelyNoKeyOverlap
+  href: api/Tests.PersistentMapSimpleLargeTests.html#Tests_PersistentMapSimpleLargeTests_Merge_LargeData_AbsolutelyNoKeyOverlap_
+  commentId: Overload:Tests.PersistentMapSimpleLargeTests.Merge_LargeData_AbsolutelyNoKeyOverlap
+  isSpec: "True"
+  fullName: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_AbsolutelyNoKeyOverlap
+  nameWithType: PersistentMapSimpleLargeTests.Merge_LargeData_AbsolutelyNoKeyOverlap
+- uid: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros
+  name: Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros()
+  href: api/Tests.PersistentMapSimpleLargeTests.html#Tests_PersistentMapSimpleLargeTests_Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros
+  commentId: M:Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros
+  fullName: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros()
+  nameWithType: PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros()
+- uid: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros*
+  name: Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros
+  href: api/Tests.PersistentMapSimpleLargeTests.html#Tests_PersistentMapSimpleLargeTests_Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros_
+  commentId: Overload:Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros
+  isSpec: "True"
+  fullName: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros
+  nameWithType: PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_AllOnesAndZeros
+- uid: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_SumResolver
+  name: Merge_LargeData_CompleteKeyOverlap_SumResolver()
+  href: api/Tests.PersistentMapSimpleLargeTests.html#Tests_PersistentMapSimpleLargeTests_Merge_LargeData_CompleteKeyOverlap_SumResolver
+  commentId: M:Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_SumResolver
+  fullName: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_SumResolver()
+  nameWithType: PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_SumResolver()
+- uid: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_SumResolver*
+  name: Merge_LargeData_CompleteKeyOverlap_SumResolver
+  href: api/Tests.PersistentMapSimpleLargeTests.html#Tests_PersistentMapSimpleLargeTests_Merge_LargeData_CompleteKeyOverlap_SumResolver_
+  commentId: Overload:Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_SumResolver
+  isSpec: "True"
+  fullName: Tests.PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_SumResolver
+  nameWithType: PersistentMapSimpleLargeTests.Merge_LargeData_CompleteKeyOverlap_SumResolver

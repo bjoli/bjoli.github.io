@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class IntMapBenchmarks | doc </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class IntMapBenchmarks | doc ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/bjoli/Map/new/main/apiSpec/new?filename=Benchmarks_IntMapBenchmarks.md&amp;value=---%0Auid%3A%20Benchmarks.IntMapBenchmarks%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="doc">
+            doc
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Benchmarks.IntMapBenchmarks">
+
+
+
+  <h1 id="Benchmarks_IntMapBenchmarks" data-uid="Benchmarks.IntMapBenchmarks" class="text-break">
+Class IntMapBenchmarks  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L9"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Benchmarks.html">Benchmarks</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Benchmarks.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[MemoryDiagnoser(true)]
+public class IntMapBenchmarks</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">IntMapBenchmarks</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="Benchmarks_IntMapBenchmarks_N_" data-uid="Benchmarks.IntMapBenchmarks.N*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_N" data-uid="Benchmarks.IntMapBenchmarks.N">
+  N
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L24"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Params(new object?[] { 100, 1000, 10000, 100000 })]
+public int N { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Build_Dict_" data-uid="Benchmarks.IntMapBenchmarks.Build_Dict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Build_Dict" data-uid="Benchmarks.IntMapBenchmarks.Build_Dict">
+  Build_Dict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L95"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(95, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Dictionary&lt;int, int&gt; Build_Dict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Build_ExtHashMap_" data-uid="Benchmarks.IntMapBenchmarks.Build_ExtHashMap*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Build_ExtHashMap" data-uid="Benchmarks.IntMapBenchmarks.Build_ExtHashMap">
+  Build_ExtHashMap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L111"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(111, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public HashMap&lt;int, int&gt; Build_ExtHashMap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">HashMap</span>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Build_ImmDict_" data-uid="Benchmarks.IntMapBenchmarks.Build_ImmDict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Build_ImmDict" data-uid="Benchmarks.IntMapBenchmarks.Build_ImmDict">
+  Build_ImmDict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L87"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(87, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public ImmutableDictionary&lt;int, int&gt; Build_ImmDict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutabledictionary-2">ImmutableDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Build_ImmSortedDict_" data-uid="Benchmarks.IntMapBenchmarks.Build_ImmSortedDict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Build_ImmSortedDict" data-uid="Benchmarks.IntMapBenchmarks.Build_ImmSortedDict">
+  Build_ImmSortedDict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L103"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(103, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public ImmutableSortedDictionary&lt;int, int&gt; Build_ImmSortedDict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablesorteddictionary-2">ImmutableSortedDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Build_Map_" data-uid="Benchmarks.IntMapBenchmarks.Build_Map*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Build_Map" data-uid="Benchmarks.IntMapBenchmarks.Build_Map">
+  Build_Map()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L63"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(63, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Map&lt;int, int&gt; Build_Map()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Map.Map-2.html">Map</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Build_MapBuilder_" data-uid="Benchmarks.IntMapBenchmarks.Build_MapBuilder*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Build_MapBuilder" data-uid="Benchmarks.IntMapBenchmarks.Build_MapBuilder">
+  Build_MapBuilder()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L79"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(79, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Map&lt;int, int&gt; Build_MapBuilder()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Map.Map-2.html">Map</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Build_TransientMap_" data-uid="Benchmarks.IntMapBenchmarks.Build_TransientMap*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Build_TransientMap" data-uid="Benchmarks.IntMapBenchmarks.Build_TransientMap">
+  Build_TransientMap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L71"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(71, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Map&lt;int, int&gt; Build_TransientMap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Map.Map-2.html">Map</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_IterateInternal_Map_" data-uid="Benchmarks.IntMapBenchmarks.IterateInternal_Map*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_IterateInternal_Map" data-uid="Benchmarks.IntMapBenchmarks.IterateInternal_Map">
+  IterateInternal_Map()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L260"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(260, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public int IterateInternal_Map()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Iterate_Dict_" data-uid="Benchmarks.IntMapBenchmarks.Iterate_Dict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Iterate_Dict" data-uid="Benchmarks.IntMapBenchmarks.Iterate_Dict">
+  Iterate_Dict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L280"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(280, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public int Iterate_Dict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Iterate_ExtHashMap_" data-uid="Benchmarks.IntMapBenchmarks.Iterate_ExtHashMap*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Iterate_ExtHashMap" data-uid="Benchmarks.IntMapBenchmarks.Iterate_ExtHashMap">
+  Iterate_ExtHashMap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L288"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(288, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public int Iterate_ExtHashMap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Iterate_ImmDict_" data-uid="Benchmarks.IntMapBenchmarks.Iterate_ImmDict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Iterate_ImmDict" data-uid="Benchmarks.IntMapBenchmarks.Iterate_ImmDict">
+  Iterate_ImmDict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L272"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(272, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public int Iterate_ImmDict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Iterate_Map_" data-uid="Benchmarks.IntMapBenchmarks.Iterate_Map*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Iterate_Map" data-uid="Benchmarks.IntMapBenchmarks.Iterate_Map">
+  Iterate_Map()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L251"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(251, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public int Iterate_Map()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Remove_Dict_" data-uid="Benchmarks.IntMapBenchmarks.Remove_Dict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Remove_Dict" data-uid="Benchmarks.IntMapBenchmarks.Remove_Dict">
+  Remove_Dict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L323"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(323, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Dictionary&lt;int, int&gt; Remove_Dict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Remove_ExtHashMap_" data-uid="Benchmarks.IntMapBenchmarks.Remove_ExtHashMap*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Remove_ExtHashMap" data-uid="Benchmarks.IntMapBenchmarks.Remove_ExtHashMap">
+  Remove_ExtHashMap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L332"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(332, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public HashMap&lt;int, int&gt; Remove_ExtHashMap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">HashMap</span>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Remove_ImmDict_" data-uid="Benchmarks.IntMapBenchmarks.Remove_ImmDict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Remove_ImmDict" data-uid="Benchmarks.IntMapBenchmarks.Remove_ImmDict">
+  Remove_ImmDict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L315"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(315, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public ImmutableDictionary&lt;int, int&gt; Remove_ImmDict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutabledictionary-2">ImmutableDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Remove_Map_" data-uid="Benchmarks.IntMapBenchmarks.Remove_Map*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Remove_Map" data-uid="Benchmarks.IntMapBenchmarks.Remove_Map">
+  Remove_Map()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L299"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(299, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Map&lt;int, int&gt; Remove_Map()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Map.Map-2.html">Map</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Remove_TransientMap_" data-uid="Benchmarks.IntMapBenchmarks.Remove_TransientMap*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Remove_TransientMap" data-uid="Benchmarks.IntMapBenchmarks.Remove_TransientMap">
+  Remove_TransientMap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L307"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(307, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Map&lt;int, int&gt; Remove_TransientMap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Map.Map-2.html">Map</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Retrieve_Dict_" data-uid="Benchmarks.IntMapBenchmarks.Retrieve_Dict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Retrieve_Dict" data-uid="Benchmarks.IntMapBenchmarks.Retrieve_Dict">
+  Retrieve_Dict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L141"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(141, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public int Retrieve_Dict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Retrieve_ExtHashMap_" data-uid="Benchmarks.IntMapBenchmarks.Retrieve_ExtHashMap*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Retrieve_ExtHashMap" data-uid="Benchmarks.IntMapBenchmarks.Retrieve_ExtHashMap">
+  Retrieve_ExtHashMap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L152"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(152, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public int Retrieve_ExtHashMap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Retrieve_ImmDict_" data-uid="Benchmarks.IntMapBenchmarks.Retrieve_ImmDict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Retrieve_ImmDict" data-uid="Benchmarks.IntMapBenchmarks.Retrieve_ImmDict">
+  Retrieve_ImmDict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L131"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(131, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public int Retrieve_ImmDict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Retrieve_Map_" data-uid="Benchmarks.IntMapBenchmarks.Retrieve_Map*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Retrieve_Map" data-uid="Benchmarks.IntMapBenchmarks.Retrieve_Map">
+  Retrieve_Map()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L121"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(121, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public int Retrieve_Map()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Setup_" data-uid="Benchmarks.IntMapBenchmarks.Setup*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Setup" data-uid="Benchmarks.IntMapBenchmarks.Setup">
+  Setup()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L26"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[GlobalSetup]
+public void Setup()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_UpdateSet_Dict_" data-uid="Benchmarks.IntMapBenchmarks.UpdateSet_Dict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_UpdateSet_Dict" data-uid="Benchmarks.IntMapBenchmarks.UpdateSet_Dict">
+  UpdateSet_Dict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L233"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(233, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Dictionary&lt;int, int&gt; UpdateSet_Dict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_UpdateSet_ExtHashMap_" data-uid="Benchmarks.IntMapBenchmarks.UpdateSet_ExtHashMap*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_UpdateSet_ExtHashMap" data-uid="Benchmarks.IntMapBenchmarks.UpdateSet_ExtHashMap">
+  UpdateSet_ExtHashMap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L241"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(241, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public HashMap&lt;int, int&gt; UpdateSet_ExtHashMap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">HashMap</span>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_UpdateSet_ImmDict_" data-uid="Benchmarks.IntMapBenchmarks.UpdateSet_ImmDict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_UpdateSet_ImmDict" data-uid="Benchmarks.IntMapBenchmarks.UpdateSet_ImmDict">
+  UpdateSet_ImmDict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L225"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(225, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public ImmutableDictionary&lt;int, int&gt; UpdateSet_ImmDict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutabledictionary-2">ImmutableDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_UpdateSet_Map_" data-uid="Benchmarks.IntMapBenchmarks.UpdateSet_Map*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_UpdateSet_Map" data-uid="Benchmarks.IntMapBenchmarks.UpdateSet_Map">
+  UpdateSet_Map()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L209"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(209, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Map&lt;int, int&gt; UpdateSet_Map()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Map.Map-2.html">Map</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_UpdateSet_TransientMap_" data-uid="Benchmarks.IntMapBenchmarks.UpdateSet_TransientMap*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_UpdateSet_TransientMap" data-uid="Benchmarks.IntMapBenchmarks.UpdateSet_TransientMap">
+  UpdateSet_TransientMap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L217"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(217, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Map&lt;int, int&gt; UpdateSet_TransientMap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Map.Map-2.html">Map</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Update_Dict_" data-uid="Benchmarks.IntMapBenchmarks.Update_Dict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Update_Dict" data-uid="Benchmarks.IntMapBenchmarks.Update_Dict">
+  Update_Dict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L191"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(191, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Dictionary&lt;int, int&gt; Update_Dict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Update_ExtHashMap_" data-uid="Benchmarks.IntMapBenchmarks.Update_ExtHashMap*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Update_ExtHashMap" data-uid="Benchmarks.IntMapBenchmarks.Update_ExtHashMap">
+  Update_ExtHashMap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L199"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(199, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public HashMap&lt;int, int&gt; Update_ExtHashMap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">HashMap</span>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Update_ImmDict_" data-uid="Benchmarks.IntMapBenchmarks.Update_ImmDict*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Update_ImmDict" data-uid="Benchmarks.IntMapBenchmarks.Update_ImmDict">
+  Update_ImmDict()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L183"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(183, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public ImmutableDictionary&lt;int, int&gt; Update_ImmDict()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutabledictionary-2">ImmutableDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Update_Map_" data-uid="Benchmarks.IntMapBenchmarks.Update_Map*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Update_Map" data-uid="Benchmarks.IntMapBenchmarks.Update_Map">
+  Update_Map()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L166"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(166, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Map&lt;int, int&gt; Update_Map()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Map.Map-2.html">Map</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Benchmarks_IntMapBenchmarks_Update_TransientMap_" data-uid="Benchmarks.IntMapBenchmarks.Update_TransientMap*"></a>
+
+  <h3 id="Benchmarks_IntMapBenchmarks_Update_TransientMap" data-uid="Benchmarks.IntMapBenchmarks.Update_TransientMap">
+  Update_TransientMap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L174"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Benchmark(174, &quot;/var/home/linus/Programmering/c#/Map/Benchmarks/IntComparison.cs&quot;)]
+public Map&lt;int, int&gt; Update_TransientMap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Map.Map-2.html">Map</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/bjoli/Map/blob/main/Benchmarks/IntComparison.cs/#L9" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

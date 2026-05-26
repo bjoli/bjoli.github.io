@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title> | doc </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content=" | doc ">
+      
+      
+      <link rel="icon" href="../../../favicon.ico">
+      <link rel="stylesheet" href="../../../public/docfx.min.css">
+      <link rel="stylesheet" href="../../../public/main.css">
+      <meta name="docfx:navrel" content="../../../toc.html">
+      <meta name="docfx:tocrel" content="../../../toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/bjoli/Map/blob/main/Benchmarks/BenchmarkDotNet.Artifacts/results/oldold.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../../../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../../../index.html">
+            <img id="logo" class="svg" src="../../../logo.svg" alt="doc">
+            doc
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+
+<pre><code>
+BenchmarkDotNet v0.15.8, Linux Fedora Linux 44 (Container Image)
+AMD Ryzen 9 7900 3.02GHz, 1 CPU, 24 logical and 12 physical cores
+.NET SDK 10.0.107
+  [Host]   : .NET 10.0.7 (10.0.7, 10.0.726.21808), X64 RyuJIT x86-64-v4
+  ShortRun : .NET 10.0.7 (10.0.7, 10.0.726.21808), X64 RyuJIT x86-64-v4
+
+Job=ShortRun  IterationCount=3  LaunchCount=1  
+WarmupCount=3  
+
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>N</th>
+<th style="text-align: right;">Mean</th>
+<th style="text-align: right;">Error</th>
+<th style="text-align: right;">StdDev</th>
+<th style="text-align: right;">Gen0</th>
+<th style="text-align: right;">Gen1</th>
+<th style="text-align: right;">Allocated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Retrieve_Map</strong></td>
+<td><strong>100</strong></td>
+<td style="text-align: right;"><strong>26.28 ns</strong></td>
+<td style="text-align: right;"><strong>0.315 ns</strong></td>
+<td style="text-align: right;"><strong>0.017 ns</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+</tr>
+<tr>
+<td>Update_Map</td>
+<td>100</td>
+<td style="text-align: right;">351.52 ns</td>
+<td style="text-align: right;">105.449 ns</td>
+<td style="text-align: right;">5.780 ns</td>
+<td style="text-align: right;">0.2546</td>
+<td style="text-align: right;">0.0005</td>
+<td style="text-align: right;">4264 B</td>
+</tr>
+<tr>
+<td>UpdateSet_Map</td>
+<td>100</td>
+<td style="text-align: right;">349.96 ns</td>
+<td style="text-align: right;">115.212 ns</td>
+<td style="text-align: right;">6.315 ns</td>
+<td style="text-align: right;">0.2561</td>
+<td style="text-align: right;">0.0005</td>
+<td style="text-align: right;">4288 B</td>
+</tr>
+<tr>
+<td>Iterate_Map</td>
+<td>100</td>
+<td style="text-align: right;">207.07 ns</td>
+<td style="text-align: right;">17.562 ns</td>
+<td style="text-align: right;">0.963 ns</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+</tr>
+<tr>
+<td>IterateInternal_Map</td>
+<td>100</td>
+<td style="text-align: right;">91.08 ns</td>
+<td style="text-align: right;">3.447 ns</td>
+<td style="text-align: right;">0.189 ns</td>
+<td style="text-align: right;">0.0052</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">88 B</td>
+</tr>
+<tr>
+<td>Remove_Map</td>
+<td>100</td>
+<td style="text-align: right;">364.13 ns</td>
+<td style="text-align: right;">64.781 ns</td>
+<td style="text-align: right;">3.551 ns</td>
+<td style="text-align: right;">0.2494</td>
+<td style="text-align: right;">0.0005</td>
+<td style="text-align: right;">4176 B</td>
+</tr>
+<tr>
+<td><strong>Retrieve_Map</strong></td>
+<td><strong>1000</strong></td>
+<td style="text-align: right;"><strong>255.08 ns</strong></td>
+<td style="text-align: right;"><strong>28.617 ns</strong></td>
+<td style="text-align: right;"><strong>1.569 ns</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+</tr>
+<tr>
+<td>Update_Map</td>
+<td>1000</td>
+<td style="text-align: right;">4,525.95 ns</td>
+<td style="text-align: right;">2,453.689 ns</td>
+<td style="text-align: right;">134.495 ns</td>
+<td style="text-align: right;">3.8834</td>
+<td style="text-align: right;">0.0992</td>
+<td style="text-align: right;">65016 B</td>
+</tr>
+<tr>
+<td>UpdateSet_Map</td>
+<td>1000</td>
+<td style="text-align: right;">5,344.63 ns</td>
+<td style="text-align: right;">1,729.919 ns</td>
+<td style="text-align: right;">94.823 ns</td>
+<td style="text-align: right;">4.1351</td>
+<td style="text-align: right;">0.1373</td>
+<td style="text-align: right;">69184 B</td>
+</tr>
+<tr>
+<td>Iterate_Map</td>
+<td>1000</td>
+<td style="text-align: right;">1,304.92 ns</td>
+<td style="text-align: right;">28.169 ns</td>
+<td style="text-align: right;">1.544 ns</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+</tr>
+<tr>
+<td>IterateInternal_Map</td>
+<td>1000</td>
+<td style="text-align: right;">408.67 ns</td>
+<td style="text-align: right;">53.020 ns</td>
+<td style="text-align: right;">2.906 ns</td>
+<td style="text-align: right;">0.0052</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">88 B</td>
+</tr>
+<tr>
+<td>Remove_Map</td>
+<td>1000</td>
+<td style="text-align: right;">5,321.10 ns</td>
+<td style="text-align: right;">894.449 ns</td>
+<td style="text-align: right;">49.028 ns</td>
+<td style="text-align: right;">3.7613</td>
+<td style="text-align: right;">0.0839</td>
+<td style="text-align: right;">63008 B</td>
+</tr>
+<tr>
+<td><strong>Retrieve_Map</strong></td>
+<td><strong>10000</strong></td>
+<td style="text-align: right;"><strong>4,158.33 ns</strong></td>
+<td style="text-align: right;"><strong>85.172 ns</strong></td>
+<td style="text-align: right;"><strong>4.669 ns</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+</tr>
+<tr>
+<td>Update_Map</td>
+<td>10000</td>
+<td style="text-align: right;">65,768.08 ns</td>
+<td style="text-align: right;">6,051.489 ns</td>
+<td style="text-align: right;">331.703 ns</td>
+<td style="text-align: right;">48.0957</td>
+<td style="text-align: right;">7.4463</td>
+<td style="text-align: right;">806376 B</td>
+</tr>
+<tr>
+<td>UpdateSet_Map</td>
+<td>10000</td>
+<td style="text-align: right;">75,091.63 ns</td>
+<td style="text-align: right;">15,932.287 ns</td>
+<td style="text-align: right;">873.302 ns</td>
+<td style="text-align: right;">48.3398</td>
+<td style="text-align: right;">7.8125</td>
+<td style="text-align: right;">810240 B</td>
+</tr>
+<tr>
+<td>Iterate_Map</td>
+<td>10000</td>
+<td style="text-align: right;">17,391.16 ns</td>
+<td style="text-align: right;">642.992 ns</td>
+<td style="text-align: right;">35.245 ns</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+</tr>
+<tr>
+<td>IterateInternal_Map</td>
+<td>10000</td>
+<td style="text-align: right;">5,643.86 ns</td>
+<td style="text-align: right;">227.653 ns</td>
+<td style="text-align: right;">12.478 ns</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">88 B</td>
+</tr>
+<tr>
+<td>Remove_Map</td>
+<td>10000</td>
+<td style="text-align: right;">82,414.96 ns</td>
+<td style="text-align: right;">40,201.294 ns</td>
+<td style="text-align: right;">2,203.569 ns</td>
+<td style="text-align: right;">47.4854</td>
+<td style="text-align: right;">6.7139</td>
+<td style="text-align: right;">794944 B</td>
+</tr>
+<tr>
+<td><strong>Retrieve_Map</strong></td>
+<td><strong>100000</strong></td>
+<td style="text-align: right;"><strong>92,520.81 ns</strong></td>
+<td style="text-align: right;"><strong>2,023.526 ns</strong></td>
+<td style="text-align: right;"><strong>110.916 ns</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+</tr>
+<tr>
+<td>Update_Map</td>
+<td>100000</td>
+<td style="text-align: right;">1,473,093.71 ns</td>
+<td style="text-align: right;">1,586,814.224 ns</td>
+<td style="text-align: right;">86,978.642 ns</td>
+<td style="text-align: right;">644.5313</td>
+<td style="text-align: right;">292.9688</td>
+<td style="text-align: right;">10805952 B</td>
+</tr>
+<tr>
+<td>UpdateSet_Map</td>
+<td>100000</td>
+<td style="text-align: right;">1,520,056.62 ns</td>
+<td style="text-align: right;">1,743,719.854 ns</td>
+<td style="text-align: right;">95,579.169 ns</td>
+<td style="text-align: right;">646.4844</td>
+<td style="text-align: right;">296.8750</td>
+<td style="text-align: right;">10845480 B</td>
+</tr>
+<tr>
+<td>Iterate_Map</td>
+<td>100000</td>
+<td style="text-align: right;">286,309.40 ns</td>
+<td style="text-align: right;">20,053.294 ns</td>
+<td style="text-align: right;">1,099.189 ns</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+</tr>
+<tr>
+<td>IterateInternal_Map</td>
+<td>100000</td>
+<td style="text-align: right;">142,751.04 ns</td>
+<td style="text-align: right;">6,142.855 ns</td>
+<td style="text-align: right;">336.711 ns</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">88 B</td>
+</tr>
+<tr>
+<td>Remove_Map</td>
+<td>100000</td>
+<td style="text-align: right;">1,627,567.51 ns</td>
+<td style="text-align: right;">595,897.114 ns</td>
+<td style="text-align: right;">32,663.132 ns</td>
+<td style="text-align: right;">638.6719</td>
+<td style="text-align: right;">298.8281</td>
+<td style="text-align: right;">10710416 B</td>
+</tr>
+</tbody>
+</table>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/bjoli/Map/blob/main/Benchmarks/BenchmarkDotNet.Artifacts/results/oldold.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

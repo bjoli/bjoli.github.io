@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title> | doc </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content=" | doc ">
+      
+      
+      <link rel="icon" href="../../../favicon.ico">
+      <link rel="stylesheet" href="../../../public/docfx.min.css">
+      <link rel="stylesheet" href="../../../public/main.css">
+      <meta name="docfx:navrel" content="../../../toc.html">
+      <meta name="docfx:tocrel" content="../../../toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/bjoli/Map/blob/main/Benchmarks/BenchmarkDotNet.Artifacts/results/Benchmarks.IntMapBenchmarks-report-github.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../../../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../../../index.html">
+            <img id="logo" class="svg" src="../../../logo.svg" alt="doc">
+            doc
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+
+<pre><code>
+BenchmarkDotNet v0.15.8, Linux Fedora Linux 44 (Container Image)
+AMD Ryzen 9 7900 4.55GHz, 1 CPU, 24 logical and 12 physical cores
+.NET SDK 10.0.107
+  [Host]     : .NET 10.0.7 (10.0.7, 10.0.726.21808), X64 RyuJIT x86-64-v4
+  DefaultJob : .NET 10.0.7 (10.0.7, 10.0.726.21808), X64 RyuJIT x86-64-v4
+
+
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>N</th>
+<th style="text-align: right;">Mean</th>
+<th style="text-align: right;">Error</th>
+<th style="text-align: right;">StdDev</th>
+<th style="text-align: right;">Gen0</th>
+<th style="text-align: right;">Allocated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IterateInternal_Map</strong></td>
+<td><strong>100</strong></td>
+<td style="text-align: right;"><strong>81.62 ns</strong></td>
+<td style="text-align: right;"><strong>0.424 ns</strong></td>
+<td style="text-align: right;"><strong>0.397 ns</strong></td>
+<td style="text-align: right;"><strong>0.0052</strong></td>
+<td style="text-align: right;"><strong>88 B</strong></td>
+</tr>
+<tr>
+<td><strong>IterateInternal_Map</strong></td>
+<td><strong>1000</strong></td>
+<td style="text-align: right;"><strong>387.60 ns</strong></td>
+<td style="text-align: right;"><strong>1.130 ns</strong></td>
+<td style="text-align: right;"><strong>1.057 ns</strong></td>
+<td style="text-align: right;"><strong>0.0052</strong></td>
+<td style="text-align: right;"><strong>88 B</strong></td>
+</tr>
+<tr>
+<td><strong>IterateInternal_Map</strong></td>
+<td><strong>10000</strong></td>
+<td style="text-align: right;"><strong>5,076.88 ns</strong></td>
+<td style="text-align: right;"><strong>16.666 ns</strong></td>
+<td style="text-align: right;"><strong>13.917 ns</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+<td style="text-align: right;"><strong>88 B</strong></td>
+</tr>
+<tr>
+<td><strong>IterateInternal_Map</strong></td>
+<td><strong>100000</strong></td>
+<td style="text-align: right;"><strong>125,158.45 ns</strong></td>
+<td style="text-align: right;"><strong>1,458.512 ns</strong></td>
+<td style="text-align: right;"><strong>1,364.293 ns</strong></td>
+<td style="text-align: right;"><strong>-</strong></td>
+<td style="text-align: right;"><strong>88 B</strong></td>
+</tr>
+</tbody>
+</table>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/bjoli/Map/blob/main/Benchmarks/BenchmarkDotNet.Artifacts/results/Benchmarks.IntMapBenchmarks-report-github.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

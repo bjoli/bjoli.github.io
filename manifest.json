@@ -1,0 +1,392 @@
+{
+  "source_base_path": "/var/home/linus/Programmering/c#/Map",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Benchmarks/BenchmarkDotNet.Artifacts/results/Benchmarks.IntMapBenchmarks-report-github.md",
+      "output": {
+        ".html": {
+          "relative_path": "Benchmarks/BenchmarkDotNet.Artifacts/results/Benchmarks.IntMapBenchmarks-report-github.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Benchmarks/BenchmarkDotNet.Artifacts/results/Full of the newest changes.md",
+      "output": {
+        ".html": {
+          "relative_path": "Benchmarks/BenchmarkDotNet.Artifacts/results/Full of the newest changes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Benchmarks/BenchmarkDotNet.Artifacts/results/new/Benchmarks.IntMapBenchmarks-report-github.md",
+      "output": {
+        ".html": {
+          "relative_path": "Benchmarks/BenchmarkDotNet.Artifacts/results/new/Benchmarks.IntMapBenchmarks-report-github.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Benchmarks/BenchmarkDotNet.Artifacts/results/old/Benchmarks.IntMapBenchmarks-report-github.md",
+      "output": {
+        ".html": {
+          "relative_path": "Benchmarks/BenchmarkDotNet.Artifacts/results/old/Benchmarks.IntMapBenchmarks-report-github.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Benchmarks/BenchmarkDotNet.Artifacts/results/oldold.md",
+      "output": {
+        ".html": {
+          "relative_path": "Benchmarks/BenchmarkDotNet.Artifacts/results/oldold.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Benchmarks/FullResults/Benchmarks.IntMapBenchmarks-report-github.md",
+      "output": {
+        ".html": {
+          "relative_path": "Benchmarks/FullResults/Benchmarks.IntMapBenchmarks-report-github.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Benchmarks.IntMapBenchmarks.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Benchmarks.IntMapBenchmarks.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Benchmarks.IntMapBenchmarks",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Benchmarks.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Benchmarks.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Benchmarks",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.IKeyValueAction-2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.IKeyValueAction-2.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.IKeyValueAction<TK, TV>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.Map-2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.Map-2.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.Map<TK, TV>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.MapBuilder-2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.MapBuilder-2.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.MapBuilder<TK, TV>",
+      "Summary": "<p sourcefile=\"api/Map.MapBuilder-2.yml\" sourcestartlinenumber=\"1\">The MapBuilder is a mutable helper for creating an immutable Map.\nIt's more efficient to add items to this builder first and then\nconvert it to a Map in one go, rather than creating a new Map for each addition.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.MapEnumerator-2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.MapEnumerator-2.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.MapEnumerator<TK, TV>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.MapKeyCollection-2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.MapKeyCollection-2.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.MapKeyCollection<TK, TV>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.MapKeyEnumerator-2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.MapKeyEnumerator-2.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.MapKeyEnumerator<TK, TV>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.MapValueCollection-2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.MapValueCollection-2.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.MapValueCollection<TK, TV>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.MapValueEnumerator-2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.MapValueEnumerator-2.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.MapValueEnumerator<TK, TV>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.NodeBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.NodeBase.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.NodeBase",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.OwnerId.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.OwnerId.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.OwnerId",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.TransientMap-2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.TransientMap-2.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map.TransientMap<TK, TV>",
+      "Summary": "<p sourcefile=\"api/Map.TransientMap-2.yml\" sourcestartlinenumber=\"1\">A mutable, transient version of a <xref href=\"Map.Map%602\" data-throw-if-not-resolved=\"false\"></xref> that can be efficiently modified\nbefore being converted back to an immutable map.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Map.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Map.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Map",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Tests.MapTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Tests.MapTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Tests.MapTests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Tests.PersistentMapMergeTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Tests.PersistentMapMergeTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Tests.PersistentMapMergeTests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Tests.PersistentMapSimpleLargeTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Tests.PersistentMapSimpleLargeTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Tests.PersistentMapSimpleLargeTests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Tests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Tests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Tests",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
